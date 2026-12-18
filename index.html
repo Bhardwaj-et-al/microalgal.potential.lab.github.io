@@ -5,9 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Microalgal Potential Laboratory | Science for Sustainability</title>
+<title>Microalgal Potential Laboratory | Sustainable Innovation</title>
 
-<meta name="description" content="Exploring the biological, biotechnological, agricultural and environmental potential of microalgae and cyanobacteria for sustainable innovation.">
+<meta name="description" content="Microalgal Potential Laboratory explores microalgae and cyanobacteria for biotechnology, sustainable agriculture, biostimulants, bioactive compounds and environmental innovation.">
 
 <meta name="theme-color" content="#123b2c">
 
@@ -36,7 +36,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 85px;
+  scroll-padding-top: 90px;
 }
 
 body {
@@ -85,14 +85,30 @@ img {
   margin-bottom: 42px;
 }
 
+.btn {
+  display: inline-block;
+  background: var(--lime);
+  color: var(--deep);
+  padding: 14px 25px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: .25s;
+}
+
+.btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
 /* NAVIGATION */
 
 .navbar {
-  height: 76px;
+  min-height: 76px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 7%;
+  padding: 14px 7%;
   background: white;
   position: sticky;
   top: 0;
@@ -101,7 +117,7 @@ img {
 }
 
 .brand {
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 800;
   color: var(--green);
   letter-spacing: .5px;
@@ -113,12 +129,12 @@ img {
 
 .nav-links {
   display: flex;
-  gap: 25px;
+  gap: 20px;
   align-items: center;
 }
 
 .nav-links a {
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   color: #34443a;
   transition: color .2s;
@@ -180,22 +196,6 @@ img {
   margin: 27px 0;
 }
 
-.btn {
-  display: inline-block;
-  background: var(--lime);
-  color: var(--deep);
-  padding: 14px 25px;
-  border-radius: 4px;
-  font-size: 14px;
-  font-weight: 700;
-  transition: .25s;
-}
-
-.btn:hover {
-  background: white;
-  transform: translateY(-3px);
-}
-
 .btn-outline {
   background: transparent;
   border: 1px solid white;
@@ -242,7 +242,7 @@ img {
   margin-bottom: 6px;
 }
 
-/* RESEARCH */
+/* RESEARCH AREAS */
 
 .research {
   padding: 100px 0;
@@ -272,6 +272,7 @@ img {
 }
 
 .research-card img {
+  display: block;
   width: 100%;
   height: 210px;
   min-height: 210px;
@@ -386,6 +387,10 @@ img {
   margin-bottom: 10px;
 }
 
+.team-box p {
+  color: var(--muted);
+}
+
 /* GALLERY */
 
 .gallery {
@@ -428,6 +433,77 @@ img {
   margin: 15px 0 25px;
 }
 
+/* RESEARCHER PROFILE */
+
+.researcher-profile {
+  padding: 100px 0;
+  background: var(--light);
+}
+
+.profile-card {
+  max-width: 1000px;
+  margin: 35px auto 0;
+  padding: 45px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 35px;
+  align-items: center;
+}
+
+.profile-label {
+  color: #819c70;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.profile-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--green);
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.profile-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.profile-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 12px;
+}
+
+.profile-links a {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+  transition: .25s;
+  overflow-wrap: anywhere;
+}
+
+.profile-links a:hover {
+  background: var(--green);
+  color: white;
+  transform: translateY(-3px);
+}
+
+.social-icon {
+  font-size: 20px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
 /* CONTACT */
 
 .contact {
@@ -464,17 +540,24 @@ footer strong {
   font-size: 18px;
 }
 
-/* RESPONSIVE */
+/* RESPONSIVE DESIGN */
 
-@media(max-width: 950px) {
+@media(max-width: 1100px) {
+  .navbar {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
   .nav-links {
-    gap: 14px;
+    gap: 12px;
   }
 
   .nav-links a {
     font-size: 12px;
   }
+}
 
+@media(max-width: 950px) {
   .research-grid {
     grid-template-columns: repeat(2, minmax(0,1fr));
   }
@@ -486,18 +569,21 @@ footer strong {
   .about-image {
     height: 350px;
   }
+
+  .profile-card {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media(max-width: 650px) {
   .navbar {
-    height: auto;
     min-height: 70px;
     flex-wrap: wrap;
-    padding: 17px 6%;
+    padding: 15px 6%;
   }
 
   .brand {
-    font-size: 16px;
+    font-size: 15px;
   }
 
   .menu-toggle {
@@ -542,9 +628,15 @@ footer strong {
     max-height: 220px;
   }
 
-  .about, .research, .innovation,
-  .publications, .team, .gallery,
-  .collaboration, .contact {
+  .about,
+  .research,
+  .innovation,
+  .publications,
+  .team,
+  .gallery,
+  .collaboration,
+  .researcher-profile,
+  .contact {
     padding: 70px 0;
   }
 
@@ -552,12 +644,18 @@ footer strong {
     width: 90%;
   }
 
-  .team-box {
+  .team-box,
+  .profile-card {
     padding: 25px;
+  }
+
+  .profile-links {
+    grid-template-columns: 1fr;
   }
 
   .btn-outline {
     margin-left: 0;
+    margin-top: 12px;
   }
 }
 </style>
@@ -568,6 +666,7 @@ footer strong {
 <!-- NAVIGATION -->
 
 <nav class="navbar">
+
   <a href="#home" class="brand">
     MICROALGAL <span>POTENTIAL</span> LAB
   </a>
@@ -582,15 +681,21 @@ footer strong {
     <a href="#innovation">Innovation</a>
     <a href="#publications">Publications</a>
     <a href="#team">Team</a>
+    <a href="#researcher">Researcher Profile</a>
     <a href="#contact">Contact</a>
   </div>
+
 </nav>
 
 <!-- HERO -->
 
 <header class="hero" id="home">
+
   <div class="hero-content">
-    <div class="kicker">SCIENCE · INNOVATION · SUSTAINABILITY</div>
+
+    <div class="kicker">
+      SCIENCE · INNOVATION · SUSTAINABILITY
+    </div>
 
     <h1>Unlocking the Potential of Microalgae</h1>
 
@@ -606,18 +711,25 @@ footer strong {
     </p>
 
     <a href="#research" class="btn">Explore Our Research →</a>
+
     <a href="#about" class="btn btn-outline">Discover Our Vision</a>
+
   </div>
+
 </header>
 
 <!-- ABOUT -->
 
 <section class="about" id="about">
+
   <div class="container">
+
     <div class="about-layout">
 
       <div class="about-text">
+
         <div class="kicker">WHO WE ARE</div>
+
         <h2 class="section-heading">About the Laboratory</h2>
 
         <p>
@@ -651,6 +763,7 @@ footer strong {
             environmentally responsible solutions.
           </p>
         </div>
+
       </div>
 
       <div>
@@ -660,15 +773,19 @@ footer strong {
       </div>
 
     </div>
+
   </div>
+
 </section>
 
 <!-- RESEARCH AREAS -->
 
 <section class="research" id="research">
+
   <div class="container">
 
     <div class="kicker">EXPLORING NEW FRONTIERS</div>
+
     <h2 class="section-heading">Our Research Areas</h2>
 
     <p class="section-intro">
@@ -764,15 +881,19 @@ footer strong {
       </article>
 
     </div>
+
   </div>
+
 </section>
 
 <!-- RESEARCH AND INNOVATION -->
 
 <section class="innovation" id="innovation">
+
   <div class="container">
 
     <div class="kicker">DISCOVERY IN ACTION</div>
+
     <h2 class="section-heading">Research & Innovation</h2>
 
     <p class="section-intro">
@@ -807,15 +928,19 @@ footer strong {
       </div>
 
     </div>
+
   </div>
+
 </section>
 
 <!-- PUBLICATIONS -->
 
 <section class="publications" id="publications">
+
   <div class="container">
 
     <div class="kicker">SCIENTIFIC CONTRIBUTIONS</div>
+
     <h2 class="section-heading">Publications & Research Outputs</h2>
 
     <p class="section-intro">
@@ -825,25 +950,40 @@ footer strong {
     </p>
 
     <div class="publication-box">
+
       <h3>Scientific Publications</h3>
+
       <p>
         Research articles, reviews, conference presentations
         and other scientific contributions will be featured here.
       </p>
+
       <p style="margin-top:12px">
         Publication records are being updated.
       </p>
+
+      <p style="margin-top:15px">
+        <a href="https://scholar.google.com/citations?user=pPhs9xgAAAAJ&hl=en"
+          target="_blank" rel="noopener noreferrer"
+          style="color:#174b37;font-weight:700">
+          Explore Google Scholar Publications →
+        </a>
+      </p>
+
     </div>
 
   </div>
+
 </section>
 
 <!-- TEAM -->
 
 <section class="team" id="team">
+
   <div class="container">
 
     <div class="kicker">THE PEOPLE BEHIND THE SCIENCE</div>
+
     <h2 class="section-heading">Our Research Community</h2>
 
     <p class="section-intro">
@@ -852,27 +992,34 @@ footer strong {
     </p>
 
     <div class="team-box">
+
       <h3>Researchers & Collaborators</h3>
+
       <p>
         This platform welcomes researchers, students,
         scientists and collaborators interested in microalgal
         science, biotechnology and sustainable innovation.
       </p>
+
       <p style="margin-top:15px">
         Researcher profiles, institutional affiliations
         and collaborations will be added as the platform develops.
       </p>
+
     </div>
 
   </div>
+
 </section>
 
 <!-- GALLERY -->
 
 <section class="gallery" id="gallery">
+
   <div class="container">
 
     <div class="kicker">A GLIMPSE INTO OUR SCIENTIFIC WORLD</div>
+
     <h2 class="section-heading">Research Gallery</h2>
 
     <p class="section-intro">
@@ -901,18 +1048,24 @@ footer strong {
         alt="Nature and sustainability">
 
     </div>
+
   </div>
+
 </section>
 
-<!-- COLLABORATION -->
+<!-- COLLABORATIONS -->
 
 <section class="collaboration" id="collaborations">
+
   <div class="container">
+
     <div class="collaboration-inner">
 
       <div class="kicker">CONNECT · COLLABORATE · DISCOVER</div>
 
-      <h2 class="section-heading">Let's Explore New Possibilities Together</h2>
+      <h2 class="section-heading">
+        Let's Explore New Possibilities Together
+      </h2>
 
       <p>
         We welcome scientific collaborations, interdisciplinary
@@ -924,12 +1077,86 @@ footer strong {
       <a href="#contact" class="btn">Connect With Us →</a>
 
     </div>
+
   </div>
+
+</section>
+
+<!-- RESEARCHER PROFILE -->
+
+<section class="researcher-profile" id="researcher">
+
+  <div class="container">
+
+    <div class="kicker">SCIENTIFIC NETWORK & ACADEMIC IDENTITY</div>
+
+    <h2 class="section-heading">Connect With Our Researcher</h2>
+
+    <p class="section-intro">
+      Explore our researcher's academic contributions,
+      scientific publications and professional network.
+    </p>
+
+    <div class="profile-card">
+
+      <div>
+
+        <div class="profile-label">
+          RESEARCHER & SCIENTIFIC CONTRIBUTOR
+        </div>
+
+        <h3>Rupesh Bhardwaj</h3>
+
+        <p>
+          Researcher in Microalgal Biotechnology,
+          Sustainable Agriculture, Bioactive Metabolites
+          and Environmental Biotechnology.
+        </p>
+
+        <p style="margin-top:15px">
+          Exploring the potential of microalgae and
+          cyanobacteria for sustainable innovation.
+        </p>
+
+      </div>
+
+      <div class="profile-links">
+
+        <a href="mailto:bhardwaj.et.al@gmail.com">
+          <span class="social-icon">✉</span>
+          <span>Email<br>Contact</span>
+        </a>
+
+        <a href="https://orcid.org/0009-0009-1212-4610"
+          target="_blank" rel="noopener noreferrer">
+          <span class="social-icon">iD</span>
+          <span>ORCID<br>Research Identity</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/rupesh-bhardwaj-442365303/"
+          target="_blank" rel="noopener noreferrer">
+          <span class="social-icon">in</span>
+          <span>LinkedIn<br>Professional Profile</span>
+        </a>
+
+        <a href="https://scholar.google.com/citations?user=pPhs9xgAAAAJ&hl=en"
+          target="_blank" rel="noopener noreferrer">
+          <span class="social-icon">G</span>
+          <span>Google Scholar<br>Publications & Citations</span>
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
 </section>
 
 <!-- CONTACT -->
 
 <section class="contact" id="contact">
+
   <div class="container">
 
     <div class="kicker" style="color:#b4d49a">
@@ -940,33 +1167,52 @@ footer strong {
 
     <p>
       Interested in research collaborations, scientific
-      discussions or exploring new opportunities in
-      microalgal biotechnology?
+      discussions, academic partnerships or exploring
+      opportunities in microalgal biotechnology?
     </p>
 
     <p>
-      We would be glad to connect with researchers,
-      academic institutions and industry partners.
+      We welcome researchers, academic institutions,
+      scientists and industry partners.
     </p>
 
     <p style="margin-top:25px">
       <strong>Email:</strong>
-      <a href="mailto:YOUR-EMAIL@example.com">
-        YOUR-EMAIL@example.com
+      <a href="mailto:bhardwaj.et.al@gmail.com">
+        bhardwaj.et.al@gmail.com
       </a>
     </p>
 
     <p>
-      <strong>Research:</strong>
-      Microalgae · Cyanobacteria · Sustainable Biotechnology
+      <strong>Research Identity:</strong>
+      Microalgal Potential Laboratory
+    </p>
+
+    <p>
+      <strong>Research Interests:</strong>
+      Microalgae · Cyanobacteria · Biostimulants ·
+      Sustainable Biotechnology
+    </p>
+
+    <p style="margin-top:20px">
+      <a href="https://orcid.org/0009-0009-1212-4610"
+        target="_blank" rel="noopener noreferrer">ORCID</a>
+      &nbsp; | &nbsp;
+      <a href="https://www.linkedin.com/in/rupesh-bhardwaj-442365303/"
+        target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      &nbsp; | &nbsp;
+      <a href="https://scholar.google.com/citations?user=pPhs9xgAAAAJ&hl=en"
+        target="_blank" rel="noopener noreferrer">Google Scholar</a>
     </p>
 
   </div>
+
 </section>
 
 <!-- FOOTER -->
 
 <footer>
+
   <strong>MICROALGAL POTENTIAL LABORATORY</strong>
 
   <p style="margin-top:10px">
@@ -978,28 +1224,44 @@ footer strong {
     © <span id="year"></span> Microalgal Potential Laboratory.
     All rights reserved.
   </p>
+
+  <p style="margin-top:8px">
+    <a href="#home" style="color:#b4d49a">Back to Top ↑</a>
+  </p>
+
 </footer>
+
+<!-- JAVASCRIPT -->
 
 <script>
 const menuToggle = document.getElementById('menuToggle');
 const navLinks = document.getElementById('navLinks');
 
 menuToggle.addEventListener('click', function() {
+
   const isOpen = navLinks.classList.toggle('open');
+
   menuToggle.setAttribute('aria-expanded', isOpen);
   menuToggle.textContent = isOpen ? '✕' : '☰';
+
 });
 
 document.querySelectorAll('.nav-links a').forEach(link => {
+
   link.addEventListener('click', () => {
+
     navLinks.classList.remove('open');
+
     menuToggle.setAttribute('aria-expanded', 'false');
     menuToggle.textContent = '☰';
+
   });
+
 });
 
 document.getElementById('year').textContent =
   new Date().getFullYear();
+
 </script>
 
 </body>
