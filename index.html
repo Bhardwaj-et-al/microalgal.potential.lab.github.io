@@ -196,6 +196,37 @@ body,header,.about,.projects,.collab{transition:background-color .4s}
 .pico{width:100%;height:130px;background:var(--pond);border-radius:10px;margin-bottom:18px;display:block}
 .project{will-change:transform}
 @media(max-width:700px){.panel-body{grid-template-columns:1fr}.themes span{display:none}}
+
+/* colour + life */
+#progress{background:linear-gradient(90deg,#ffd166,#ff9ec4,var(--lime),#4cc9f0)}
+.hero h1{background:linear-gradient(90deg,#fff 0%,var(--lime) 55%,#ffd166 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rot{font-family:var(--serif);font-size:clamp(20px,3vw,28px);margin-bottom:18px}
+.rot b{color:#ffd166;display:inline-block;transition:opacity .3s,transform .3s}
+.rot b.out{opacity:0;transform:translateY(8px)}
+.btn{background:linear-gradient(90deg,var(--lime),#ffd166);border-color:transparent}
+.about{background:linear-gradient(135deg,var(--mist),color-mix(in srgb,var(--lime) 22%,#fff))}
+.projects{background:linear-gradient(225deg,var(--mist),color-mix(in srgb,#ff9ec4 16%,#fff))}
+.collab{background:linear-gradient(135deg,var(--mist),color-mix(in srgb,#ffd166 22%,#fff))}
+.pillar:nth-child(1){border-left-color:#7bd88f}.pillar:nth-child(2){border-left-color:#4cc9f0}
+.pillar:nth-child(3){border-left-color:#ffb347}.pillar:nth-child(4){border-left-color:#ff8fb8}
+.chip:nth-child(4n+1){background:rgba(255,209,102,.2);color:#ffd166}.chip:nth-child(4n+2){background:rgba(255,143,184,.2);color:#ff9ec4}
+.chip:nth-child(4n+3){background:rgba(76,201,240,.2);color:#7fdcf7}
+.project:nth-child(1) .tag{color:#e07b00}.project:nth-child(2) .tag{color:#d6336c}
+.project:nth-child(3) .tag{color:#1c8fc0}.project:nth-child(4) .tag{color:#2f9e5f}
+.project{border-top:5px solid var(--leaf)}.project:nth-child(1){border-top-color:#ffb347}
+.project:nth-child(2){border-top-color:#ff8fb8}.project:nth-child(3){border-top-color:#4cc9f0}.project:nth-child(4){border-top-color:#7bd88f}
+.dot{background:linear-gradient(135deg,var(--leaf),#ffb347)}
+.step:nth-child(2) .dot{background:linear-gradient(135deg,var(--leaf),#ff8fb8)}.step:nth-child(3) .dot{background:linear-gradient(135deg,var(--leaf),#4cc9f0)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.gi{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:3/4;cursor:zoom-in;border:0;padding:0;background:var(--pond);border-bottom:5px solid #ffb347}
+.gi:nth-child(2){border-color:#ff8fb8}.gi:nth-child(3){border-color:#4cc9f0}.gi:nth-child(4){border-color:#7bd88f}
+.gi img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.gi:hover img{transform:scale(1.1)}
+.gi span{position:absolute;inset:auto 0 0 0;padding:40px 14px 12px;color:#fff;font-size:13px;text-align:left;background:linear-gradient(transparent,rgba(0,0,0,.78))}
+#lb{position:fixed;inset:0;background:rgba(5,20,15,.92);display:none;place-items:center;z-index:2000;padding:20px;cursor:zoom-out}
+#lb.on{display:grid}#lb figure{max-width:920px;color:#fff;text-align:center}
+#lb img{max-width:100%;max-height:78vh;border-radius:10px}#lb figcaption{margin-top:10px;font-size:14px}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -207,7 +238,7 @@ body,header,.about,.projects,.collab{transition:background-color .4s}
       <a class="logo" href="#home"><i></i>Microalgal Potential Lab</a>
       <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
       <div class="nav-links" id="navLinks">
-        <a href="#home">Home</a><a href="#about">About</a><a href="#research">Research</a>
+        <a href="#home">Home</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#research">Research</a>
         <a href="#projects">Projects</a><a href="#innovation">Innovation</a>
         <a href="#collaboration">Collaborate</a><a href="#contact">Contact</a>
       </div>
@@ -222,6 +253,7 @@ body,header,.about,.projects,.collab{transition:background-color .4s}
     <div class="hero-content">
       <div class="kicker" style="color:var(--lime)">Science, innovation and sustainability</div>
       <h1>Unlocking the Potential of Microalgae</h1>
+      <p class="rot">Microalgae for <b id="rot">sustainable agriculture</b></p>
       <p class="lead">Exploring the biological and biotechnological potential of microalgae and cyanobacteria to develop innovative solutions for a sustainable future.</p>
       <p class="tag">Microalgae for a Greener Tomorrow: exploring nature's potential for sustainable innovation.</p>
       <a href="#research" class="btn">Explore our research</a>
@@ -246,6 +278,15 @@ body,header,.about,.projects,.collab{transition:background-color .4s}
       <div class="pillar"><strong>Innovate</strong><p>Translate scientific discoveries into sustainable applications.</p></div>
       <div class="pillar"><strong>Collaborate</strong><p>Connect researchers and institutions across disciplines.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <div class="kicker">Under the microscope</div>
+    <h2>Microalgae gallery</h2>
+    <p class="intro">Photos of microalgae and the systems used to grow them. Tap a photo to enlarge it.</p>
+    <div class="gal" id="gal"></div>
   </div>
 </section>
 
@@ -382,6 +423,7 @@ body,header,.about,.projects,.collab{transition:background-color .4s}
   <button data-t="blue" aria-label="Phycocyanin blue" title="Phycocyanin" style="background:#2f7fc0" aria-pressed="false"></button>
   <button data-t="red" aria-label="Astaxanthin red" title="Astaxanthin" style="background:#cf5a35" aria-pressed="false"></button>
 </div>
+<div id="lb" role="dialog" aria-label="Enlarged photo"><figure><img alt=""><figcaption></figcaption></figure></div>
 <button id="top" aria-label="Back to top">↑</button>
 
 <script>
@@ -425,6 +467,18 @@ const tabs=$('#tabs'), panel=$('#panel');
    PHOTOS[0]={src:'https://upload.wikimedia.org/...',alt:'Chlorella under a microscope',credit:'Author, CC BY-SA, via Wikimedia Commons'};
    Entries left empty show the built-in illustration instead. */
 const PHOTOS=[];
+const CF=n=>'https://commons.wikimedia.org/wiki/Special:FilePath/'+n+'?width=900';
+const FP=n=>'https://commons.wikimedia.org/wiki/File:'+n;
+const IMG={
+ pbr:{f:'Photobioreactor_PBR_4000_G_IGV_Biotech.jpg',alt:'Closed photobioreactor with glass tubes for microalgae',credit:'IGV Biotech photobioreactor, Wikimedia Commons'},
+ hae:{f:'Haematococcus_pluvialis_aggregate.jpg',alt:'Haematococcus pluvialis aggregate rich in astaxanthin',credit:'Ude, CC BY-SA 3.0, Wikimedia Commons'},
+ chl:{f:'Chlamydomonas_TEM_07.jpg',alt:'Chlamydomonas reinhardtii under a transmission electron microscope',credit:'Neil916, Wikimedia Commons'},
+ chv:{f:'Formation_of_Chlorella_cell-based_spheroids.webp',alt:'Chlorella cell-based spheroids',credit:'Xu et al., CC BY 4.0, Wikimedia Commons'},
+ chy:{f:'Chlorella_with_yellow_indicative_of_chlorophyll.jpg',alt:'Chlorella cells, chlorophyll-rich',credit:'Icebob99, public domain, Wikimedia Commons'}
+};
+Object.values(IMG).forEach(m=>{m.src=CF(m.f);m.page=FP(m.f)});
+/* Photos by research area (0-5). Areas without a photo use the built-in illustration. */
+PHOTOS[0]=IMG.pbr;PHOTOS[2]=IMG.chy;PHOTOS[4]=IMG.chl;PHOTOS[5]=IMG.hae;
 const L='var(--lime)';
 const cell=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${L}" fill-opacity=".16" stroke="${L}" stroke-width="2"/><circle cx="${x-r*.25}" cy="${y+r*.1}" r="${r*.45}" fill="${L}" fill-opacity=".5"/><circle cx="${x+r*.35}" cy="${y-r*.3}" r="${r*.16}" fill="#fff" fill-opacity=".7"/>`;
 const hex=(x,y,r)=>`<polygon points="${[0,1,2,3,4,5].map(i=>(x+r*Math.cos(i*1.047)).toFixed(1)+','+(y+r*Math.sin(i*1.047)).toFixed(1)).join(' ')}" fill="none" stroke="${L}" stroke-width="2.5"/>`;
@@ -456,8 +510,8 @@ function show(i){
   $('h3',panel).textContent=a.t;$('p',panel).textContent=a.d;
   $('.chips',panel).innerHTML=a.k.map(x=>'<span class="chip">'+x+'</span>').join('');
   const ph=PHOTOS[i],art=$('.art',panel);
-  if(ph){const f=document.createElement('figure'),im=new Image();im.src=ph.src;im.alt=ph.alt||a.t;im.loading='lazy';
-    const c=document.createElement('figcaption');c.textContent=ph.credit||'';f.append(im,c);art.append(f)}
+  if(ph){const f=document.createElement('figure'),im=new Image();im.src=ph.src;im.alt=ph.alt||a.t;im.loading='lazy';im.onerror=()=>{art.innerHTML=ART[i]()};
+    const c=document.createElement('figcaption');c.innerHTML='Photo: <a href="'+ph.page+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">'+ph.credit+'</a>';f.append(im,c);art.append(f)}
   else art.innerHTML=ART[i]();
 }
 show(0);
@@ -504,7 +558,7 @@ $('#copy').onclick=async function(){
   const c=$('#cells'), x=c.getContext('2d'), hero=$('.hero');
   const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
   let W,H,cells=[],mouse={x:-999,y:-999},run=true;
-  let cols=['#b6e07a','#7cc48a','#3fa070','#d6f0a0'];
+  let cols=['#b6e07a','#7cc48a','#3fa070','#d6f0a0','#ffd166','#ff9ec4'];
   window.setCells=c=>{cols=c;cells.forEach(q=>q.col=cols[Math.random()*cols.length|0])};
   function size(){
     const d=Math.min(devicePixelRatio||1,2);
@@ -563,9 +617,9 @@ $$('.project').forEach((p,i)=>{
 
 /* pigment themes */
 const THEMES={
-  green:{c:['#b6e07a','#7cc48a','#3fa070','#d6f0a0'],m:'#0b2e23'},
-  blue:{c:['#8fd3f0','#5aa9e0','#3a82c4','#c4ecfa'],m:'#0a2540'},
-  red:{c:['#ffb866','#ff8a5c','#e0603a','#ffd9a8'],m:'#3a1510'}
+  green:{c:['#b6e07a','#7cc48a','#3fa070','#d6f0a0','#ffd166','#ff9ec4'],m:'#0b2e23'},
+  blue:{c:['#8fd3f0','#5aa9e0','#3a82c4','#c4ecfa','#ffd166','#ff9ec4'],m:'#0a2540'},
+  red:{c:['#ffb866','#ff8a5c','#e0603a','#ffd9a8','#8fd3f0','#ff9ec4'],m:'#3a1510'}
 };
 function setTheme(t){
   if(!THEMES[t])t='green';
@@ -578,6 +632,29 @@ function setTheme(t){
 $$('.themes button').forEach(b=>b.onclick=()=>setTheme(b.dataset.t));
 let saved='green';try{saved=localStorage.getItem('mpl-theme')||'green'}catch(_){}
 setTheme(saved);
+
+/* gallery + lightbox */
+const gal=$('#gal'),lb=$('#lb');
+[IMG.pbr,IMG.hae,IMG.chl,IMG.chv].forEach(m=>{
+  const b=document.createElement('button'),im=new Image();
+  b.className='gi';b.type='button';im.src=m.src;im.alt=m.alt;im.loading='lazy';
+  im.onerror=()=>b.remove();
+  const c=document.createElement('span');c.textContent=m.alt;
+  b.append(im,c);
+  b.onclick=()=>{$('img',lb).src=m.src;$('img',lb).alt=m.alt;
+    $('figcaption',lb).innerHTML=m.alt+' · <a href="'+m.page+'" target="_blank" rel="noopener" style="color:#b6e07a">'+m.credit+'</a>';lb.classList.add('on')};
+  gal.append(b);
+});
+lb.onclick=e=>{if(e.target.tagName!=='A')lb.classList.remove('on')};
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+
+/* rotating hero words */
+const words=['sustainable agriculture','cleaner water','natural pigments','bioactive compounds','a greener tomorrow'],rot=$('#rot');
+let wi=0;
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{
+  rot.classList.add('out');
+  setTimeout(()=>{wi=(wi+1)%words.length;rot.textContent=words[wi];rot.classList.remove('out')},300);
+},2600);
 </script>
 </body>
 </html>
