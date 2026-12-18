@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Microalgal Potential Laboratory explores microalgae and cyanobacteria for sustainable biotechnology, agriculture and environmental innovation.">
+<title>Microalgal Potential Laboratory</title>
+
+<style>
+:root {
+  --green: #174b37;
+  --deep: #102f25;
+  --lime: #a9c98b;
+  --cream: #f6f8f2;
+  --white: #ffffff;
+  --text: #293a32;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+}
+a { text-decoration: none; color: inherit; }
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 12px #0000000c;
+}
+.logo {
+  color: var(--green);
+  font-weight: 800;
+  font-size: 19px;
+}
+.navlinks {
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+}
+.navlinks a:hover { color: #70a66e; }
+
+.hero {
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  padding: 90px 9%;
+  color: white;
+  background:
+  linear-gradient(90deg, #102f25 0%, #102f25dd 48%, #102f2570 100%),
+  url('https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=1800') center/cover;
+}
+.hero-content { max-width: 760px; }
+.eyebrow {
+  color: var(--lime);
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+h1 {
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+.hero p { font-size: 18px; color: #e3eee6; }
+.tagline {
+  font-style: italic;
+  color: var(--lime);
+  margin: 25px 0;
+}
+.btn {
+  display: inline-block;
+  background: var(--lime);
+  color: var(--deep);
+  padding: 13px 25px;
+  border-radius: 4px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+section { padding: 85px 9%; }
+.section-title {
+  color: var(--green);
+  font-size: 34px;
+  margin: 8px 0 20px;
+}
+.kicker {
+  color: #72966c;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.about { background: var(--cream); }
+.about-text { max-width: 850px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+.research-card {
+  padding: 28px;
+  background: var(--cream);
+  border-bottom: 3px solid var(--lime);
+  border-radius: 5px;
+  transition: transform .25s;
+}
+.research-card:hover { transform: translateY(-5px); }
+.research-card h3 { color: var(--green); }
+.number { color: #8eaa7c; font-size: 28px; }
+
+.projects { background: var(--deep); color: white; }
+.projects .section-title { color: white; }
+.projects p { color: #d5e3d9; }
+.project-note {
+  border-left: 3px solid var(--lime);
+  padding: 20px 25px;
+  background: #ffffff0b;
+  max-width: 850px;
+}
+
+.vision { background: var(--cream); }
+.vision-inner { max-width: 850px; }
+
+footer {
+  background: #0b241b;
+  color: white;
+  padding: 45px 9%;
+  text-align: center;
+}
+footer p { color: #c4d4c9; }
+footer a { color: var(--lime); }
+
+@media(max-width:700px) {
+  nav { flex-wrap: wrap; gap: 12px; }
+  .navlinks { gap: 13px; flex-wrap: wrap; font-size: 12px; }
+  .hero { min-height: 520px; padding: 65px 7%; }
+  section { padding: 60px 7%; }
+  .section-title { font-size: 28px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a class="logo" href="#home">MICROALGAL POTENTIAL LAB</a>
+  <div class="navlinks">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">Science · Innovation · Sustainability</div>
+    <h1>Unlocking the Potential of Microalgae</h1>
+    <p>
+      Exploring the extraordinary biological and biotechnological
+      potential of microalgae and cyanobacteria to develop
+      innovative solutions for a sustainable future.
+    </p>
+    <div class="tagline">
+      Microalgae for a Greener Tomorrow — Exploring Nature's
+      Potential for Sustainable Innovation.
+    </div>
+    <a class="btn" href="#research">Explore Our Research →</a>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="kicker">WHO WE ARE</div>
+  <h2 class="section-title">About the Laboratory</h2>
+  <div class="about-text">
+    <p>
+      Microalgal Potential Laboratory is dedicated to exploring
+      the diverse biological, biochemical and biotechnological
+      potential of microalgae and cyanobacteria as versatile
+      resources for sustainable development.
+    </p>
+    <p>
+      Our vision is to understand, harness and translate the
+      remarkable capabilities of these photosynthetic
+      microorganisms into innovative solutions for agriculture,
+      biotechnology, environmental protection and the emerging
+      bioeconomy.
+    </p>
+    <p>
+      Through interdisciplinary research integrating microbiology,
+      molecular biology, biochemistry, analytical chemistry,
+      metabolomics, proteomics and bioinformatics, we aim to bridge
+      scientific discoveries with practical applications.
+    </p>
+  </div>
+</section>
+
+<section id="research">
+  <div class="kicker">OUR SCIENTIFIC INTERESTS</div>
+  <h2 class="section-title">Research Areas</h2>
+  <p>Exploring diverse opportunities at the intersection of microalgal science and sustainability.</p>
+
+  <div class="grid">
+    <div class="research-card">
+      <div class="number">01</div>
+      <h3>Microalgal Biotechnology</h3>
+      <p>Exploring microalgal diversity, physiology, cultivation and biotechnological applications.</p>
+    </div>
+    <div class="research-card">
+      <div class="number">02</div>
+      <h3>Sustainable Agriculture</h3>
+      <p>Developing microalgae-based biostimulants, biofertilizers and biological crop protection solutions.</p>
+    </div>
+    <div class="research-card">
+      <div class="number">03</div>
+      <h3>Bioactive Compounds</h3>
+      <p>Discovering valuable metabolites and exploring their biological and functional potential.</p>
+    </div>
+    <div class="research-card">
+      <div class="number">04</div>
+      <h3>Environmental Biotechnology</h3>
+      <p>Investigating wastewater valorisation, resource recovery and environmental applications.</p>
+    </div>
+    <div class="research-card">
+      <div class="number">05</div>
+      <h3>Metabolomics & Proteomics</h3>
+      <p>Understanding biological responses through advanced analytical and omics approaches.</p>
+    </div>
+    <div class="research-card">
+      <div class="number">06</div>
+      <h3>Stress Physiology</h3>
+      <p>Studying microalgal adaptation, biochemical responses and metabolic changes under environmental stress.</p>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="kicker">DISCOVERY IN ACTION</div>
+  <h2 class="section-title">Research & Innovation</h2>
+  <div class="project-note">
+    <h3>From Fundamental Science to Sustainable Solutions</h3>
+    <p>
+      Our research aims to transform microalgal biomass,
+      metabolites and biological processes into value-added
+      products and environmentally responsible technologies.
+      This platform will showcase our ongoing research,
+      scientific discoveries, publications and future projects.
+    </p>
+  </div>
+</section>
+
+<section class="vision">
+  <div class="vision-inner">
+    <div class="kicker">OUR VISION</div>
+    <h2 class="section-title">Science for a Sustainable Future</h2>
+    <p>
+      We believe microalgae represent an extraordinary and
+      continually expanding frontier of scientific discovery.
+      By exploring their multifunctional potential, we aspire
+      to contribute to sustainable agriculture, circular
+      bioeconomy, environmental protection and greener
+      biotechnological innovations.
+    </p>
+    <h3 style="color:#174b37">
+      Discovering Potential. Driving Innovation. Sustaining the Future.
+    </h3>
+  </div>
+</section>
+
+<footer id="contact">
+  <h2>Microalgal Potential Laboratory</h2>
+  <p>Exploring Nature's Potential for Sustainable Innovation.</p>
+  <p>For research collaborations and scientific enquiries:</p>
+  <p><a href="mailto:YOUR-EMAIL@example.com">Contact the Laboratory</a></p>
+  <p>© 2026 Microalgal Potential Laboratory. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+
