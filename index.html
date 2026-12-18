@@ -1,1013 +1,317 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Microalgal Potential Laboratory | Rupesh Bhardwaj</title>
-
 <meta name="description" content="Microalgal Potential Laboratory explores microalgal biotechnology, bioactive compounds, sustainable agriculture, biostimulants, environmental biotechnology and omics-driven research.">
-
 <meta name="author" content="Rupesh Bhardwaj">
-<meta name="theme-color" content="#174b38">
-
+<meta name="theme-color" content="#0f3a2c">
+<meta property="og:title" content="Microalgal Potential Laboratory">
+<meta property="og:description" content="Microalgae for a Greener Tomorrow: exploring nature's potential for sustainable innovation.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root {
-  --green: #174b38;
-  --deep: #103829;
-  --light-green: #a9c995;
-  --cream: #f5f7f1;
-  --white: #ffffff;
-  --text: #293b32;
-  --muted: #718078;
-  --border: #e1e8df;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 85px;
-}
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  color: var(--text);
-  background: var(--white);
-  line-height: 1.7;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-.container {
-  width: min(1200px, 90%);
-  margin: auto;
-}
-
-section {
-  padding: 95px 0;
-}
-
-.section-label {
-  color: #8ba77c;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  margin-bottom: 14px;
-}
-
-.section-title {
-  color: var(--green);
-  font-family: Georgia, serif;
-  font-size: clamp(32px, 4vw, 48px);
-  line-height: 1.2;
-  margin-bottom: 20px;
-}
-
-.section-intro {
-  color: var(--muted);
-  max-width: 760px;
-  font-size: 17px;
-}
-
-/* NAVIGATION */
-
-header {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  background: rgba(255,255,255,0.97);
-  box-shadow: 0 2px 15px rgba(0,0,0,0.05);
-}
-
-nav {
-  min-height: 72px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.logo {
-  font-size: 22px;
-  font-weight: 800;
-  letter-spacing: 1px;
-  color: var(--green);
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 25px;
-}
-
-.nav-links a {
-  font-size: 15px;
-  color: #34443b;
-  transition: 0.3s;
-}
-
-.nav-links a:hover {
-  color: #85a96f;
-}
-
-.menu-toggle {
-  display: none;
-  border: 0;
-  background: none;
-  color: var(--green);
-  font-size: 28px;
-  cursor: pointer;
-}
-
-/* HERO */
-
-.hero {
-  min-height: 660px;
-  display: flex;
-  align-items: center;
-  color: white;
-  background: linear-gradient(
-    115deg,
-    #103829 0%,
-    #174b38 60%,
-    #28664c 100%
-  );
-}
-
-.hero-content {
-  max-width: 900px;
-  padding: 90px 0;
-}
-
-.hero .section-label {
-  color: #b8d39b;
-}
-
-.hero h1 {
-  font-family: Georgia, serif;
-  font-size: clamp(43px, 7vw, 78px);
-  line-height: 1.08;
-  margin: 22px 0;
-}
-
-.hero-description {
-  font-size: 19px;
-  max-width: 780px;
-  color: #e3ece5;
-  margin-bottom: 24px;
-}
-
-.tagline {
-  font-family: Georgia, serif;
-  font-size: 18px;
-  font-style: italic;
-  color: #b8d39b;
-  margin-bottom: 35px;
-}
-
-.btn {
-  display: inline-block;
-  padding: 14px 27px;
-  border-radius: 4px;
-  background: var(--light-green);
-  color: var(--deep);
-  font-weight: 700;
-  transition: 0.3s;
-}
-
-.btn:hover {
-  background: white;
-  transform: translateY(-2px);
-}
-
-.btn-outline {
-  background: transparent;
-  color: white;
-  border: 1px solid white;
-  margin-left: 12px;
-}
-
-.btn-outline:hover {
-  background: white;
-  color: var(--green);
-}
-
-/* ABOUT */
-
-.about {
-  background: var(--cream);
-}
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1.2fr .8fr;
-  gap: 60px;
-  align-items: center;
-}
-
-.about-text p {
-  margin: 18px 0;
-  color: #617068;
-  font-size: 16px;
-}
-
-.identity-card {
-  background: white;
-  padding: 38px;
-  border-radius: 8px;
-  border: 1px solid var(--border);
-  border-bottom: 4px solid var(--light-green);
-}
-
-.identity-card h3 {
-  color: var(--green);
-  font-family: Georgia, serif;
-  font-size: 25px;
-  margin-bottom: 15px;
-}
-
-.identity-card p {
-  color: var(--muted);
-  margin-bottom: 12px;
-}
-
-/* RESEARCH AREAS */
-
-.research {
-  background: white;
-}
-
-.research-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-  margin-top: 45px;
-}
-
-.research-card {
-  background: var(--cream);
-  padding: 32px;
-  border-radius: 5px;
-  border-bottom: 4px solid #a9c995;
-  transition: .3s;
-}
-
-.research-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 30px rgba(0,0,0,.07);
-}
-
-.card-number {
-  font-family: Georgia, serif;
-  color: #93a982;
-  font-size: 32px;
-  margin-bottom: 20px;
-}
-
-.research-card h3 {
-  font-size: 20px;
-  color: var(--green);
-  margin-bottom: 15px;
-}
-
-.research-card p {
-  color: #68766e;
-  font-size: 15px;
-}
-
-/* PROJECTS */
-
-.projects {
-  background: var(--cream);
-}
-
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 25px;
-  margin-top: 42px;
-}
-
-.project-card {
-  background: white;
-  padding: 35px;
-  border-radius: 6px;
-  border: 1px solid var(--border);
-}
-
-.project-tag {
-  display: inline-block;
-  color: #789568;
-  font-size: 11px;
-  letter-spacing: 2px;
-  font-weight: bold;
-  margin-bottom: 15px;
-}
-
-.project-card h3 {
-  color: var(--green);
-  font-family: Georgia, serif;
-  font-size: 23px;
-  line-height: 1.4;
-  margin-bottom: 15px;
-}
-
-.project-card p {
-  color: var(--muted);
-  font-size: 15px;
-}
-
-/* INNOVATION */
-
-.innovation {
-  background: white;
-}
-
-.innovation-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-  margin-top: 40px;
-}
-
-.innovation-card {
-  padding: 30px;
-  background: var(--cream);
-  border-radius: 5px;
-}
-
-.innovation-card h3 {
-  color: var(--green);
-  margin-bottom: 12px;
-  font-size: 19px;
-}
-
-.innovation-card p {
-  color: var(--muted);
-  font-size: 15px;
-}
-
-/* VISION */
-
-.vision {
-  background: var(--green);
-  color: white;
-  text-align: center;
-}
-
-.vision .section-title {
-  color: white;
-  max-width: 850px;
-  margin: 15px auto 25px;
-}
-
-.vision p {
-  max-width: 800px;
-  margin: auto;
-  color: #dce9df;
-  font-size: 17px;
-}
-
-/* COLLABORATION */
-
-.collaboration {
-  background: var(--cream);
-}
-
-.collab-grid {
-  display: grid;
-  grid-template-columns: .9fr 1.1fr;
-  gap: 55px;
-  align-items: start;
-  margin-top: 35px;
-}
-
-.collab-info p {
-  color: var(--muted);
-  margin: 15px 0;
-}
-
-.collab-info ul {
-  padding-left: 20px;
-  color: #53665b;
-  margin-top: 20px;
-}
-
-.collab-info li {
-  margin: 10px 0;
-}
-
-.collab-form {
-  background: white;
-  padding: 35px;
-  border-radius: 7px;
-  border: 1px solid var(--border);
-  box-shadow: 0 8px 30px rgba(0,0,0,.04);
-}
-
-.collab-form h3 {
-  font-family: Georgia, serif;
-  color: var(--green);
-  font-size: 25px;
-  margin-bottom: 22px;
-}
-
-.form-group {
-  margin-bottom: 18px;
-}
-
-.form-group label {
-  display: block;
-  font-size: 14px;
-  font-weight: 700;
-  margin-bottom: 7px;
-  color: var(--text);
-}
-
-.form-group input,
-.form-group textarea {
-  width: 100%;
-  padding: 13px;
-  border: 1px solid #dce4db;
-  border-radius: 4px;
-  font-family: inherit;
-  font-size: 15px;
-  outline: none;
-}
-
-.form-group input:focus,
-.form-group textarea:focus {
-  border-color: #83a876;
-}
-
-.form-group textarea {
-  resize: vertical;
-  min-height: 100px;
-}
-
-.submit-btn {
-  width: 100%;
-  padding: 15px;
-  border: none;
-  background: var(--green);
-  color: white;
-  border-radius: 4px;
-  font-weight: bold;
-  font-size: 15px;
-  cursor: pointer;
-  transition: .3s;
-}
-
-.submit-btn:hover {
-  background: #28664c;
-}
-
-/* CONTACT */
-
-.contact {
-  background: var(--deep);
-  color: white;
-}
-
-.contact .section-title {
-  color: white;
-}
-
-.contact .section-intro {
-  color: #d0dfd4;
-}
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 50px;
-  margin-top: 40px;
-}
-
-.contact-info p {
-  margin: 14px 0;
-  color: #d3e2d7;
-  overflow-wrap: anywhere;
-}
-
-.contact-info strong {
-  color: #b8d39b;
-}
-
-.contact-info a:hover {
-  color: #b8d39b;
-}
-
-.profile-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 25px;
-}
-
-.profile-links a {
-  display: inline-block;
-  padding: 10px 16px;
-  border: 1px solid #779784;
-  border-radius: 4px;
-  color: white;
-  font-size: 14px;
-  transition: .3s;
-}
-
-.profile-links a:hover {
-  background: #b8d39b;
-  color: var(--deep);
-  border-color: #b8d39b;
-}
-
-.contact-note {
-  padding: 28px;
-  border: 1px solid #537562;
-  border-radius: 5px;
-  align-self: center;
-}
-
-.contact-note h3 {
-  font-family: Georgia, serif;
-  font-size: 25px;
-  margin-bottom: 15px;
-  color: #b8d39b;
-}
-
-.contact-note p {
-  color: #d3e2d7;
-}
-
-/* FOOTER */
-
-footer {
-  background: #0b2c20;
-  color: #b8c9bd;
-  padding: 28px 0;
-  text-align: center;
-  font-size: 13px;
-}
-
-footer a {
-  color: #b8d39b;
-}
-
-/* RESPONSIVE */
-
-@media(max-width: 850px) {
-  .nav-links {
-    gap: 14px;
-  }
-
-  .about-grid,
-  .collab-grid,
-  .contact-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .research-grid,
-  .innovation-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media(max-width: 600px) {
-  section {
-    padding: 65px 0;
-  }
-
-  nav {
-    min-height: 65px;
-  }
-
-  .logo {
-    font-size: 16px;
-  }
-
-  .menu-toggle {
-    display: block;
-  }
-
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 65px;
-    left: 0;
-    width: 100%;
-    padding: 22px;
-    background: white;
-    flex-direction: column;
-    align-items: flex-start;
-    box-shadow: 0 8px 15px rgba(0,0,0,.08);
-  }
-
-  .nav-links.active {
-    display: flex;
-  }
-
-  .hero {
-    min-height: 590px;
-  }
-
-  .hero-description {
-    font-size: 16px;
-  }
-
-  .btn-outline {
-    margin: 12px 0 0;
-  }
-
-  .research-grid,
-  .project-grid,
-  .innovation-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .collab-form {
-    padding: 24px;
-  }
-
-  .profile-links a {
-    font-size: 13px;
-  }
-}
+:root{
+  --pond:#0b2e23; --green:#14503b; --leaf:#2f8a5f; --lime:#b6e07a; --mist:#eef4ea;
+  --paper:#fbfcf9;--glow:#17604a;--deep:#071f17; --ink:#1d2b24; --muted:#5d6e65; --line:#dbe5d7;
+  --serif:'Fraunces',Georgia,serif; --sans:'Public Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:3px}
+.container{width:min(1140px,90%);margin:auto}
+section{padding:96px 0}
+.kicker{color:var(--leaf);font-size:14px;font-weight:600;margin-bottom:10px}
+h2{font-family:var(--serif);font-weight:600;color:var(--green);font-size:clamp(30px,4vw,44px);line-height:1.15;margin-bottom:16px;letter-spacing:-.01em}
+.intro{color:var(--muted);max-width:640px;font-size:17px}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;background:var(--lime);color:var(--pond);font-weight:600;border:2px solid var(--lime);cursor:pointer;font-family:inherit;font-size:15px;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:#fff;border-color:#fff}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);margin-left:10px}
+.btn.ghost:hover{background:#fff;color:var(--pond)}
+
+/* progress + header */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--lime);z-index:1100}
+header{position:sticky;top:0;z-index:1000;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 4px 24px rgba(11,46,35,.08)}
+nav{min-height:68px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:var(--serif);font-weight:600;font-size:20px;color:var(--green);display:flex;align-items:center;gap:10px}
+.logo i{width:14px;height:14px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 4px rgba(47,138,95,.2)}
+.nav-links{display:flex;gap:6px}
+.nav-links a{font-size:15px;padding:8px 13px;border-radius:999px;color:#33463c;transition:background .2s,color .2s}
+.nav-links a:hover{background:var(--mist)}
+.nav-links a.active{background:var(--green);color:#fff}
+.menu-toggle{display:none;border:0;background:none;font-size:28px;color:var(--green);cursor:pointer}
+
+/* hero */
+.hero{position:relative;min-height:calc(100vh - 68px);min-height:calc(100svh - 68px);display:flex;align-items:center;background:radial-gradient(120% 90% at 20% 10%,var(--glow) 0%,var(--pond) 70%);color:#fff;overflow:hidden;padding:80px 0}
+#cells{position:absolute;inset:0;width:100%;height:100%}
+.hero-content{position:relative;max-width:760px;pointer-events:none}
+.hero-content a{pointer-events:auto}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(42px,7vw,78px);line-height:1.05;letter-spacing:-.02em;margin:10px 0 22px}
+.hero p.lead{font-size:19px;color:#dcebe1;max-width:620px;margin-bottom:16px}
+.hero .tag{font-family:var(--serif);font-style:italic;color:var(--lime);margin-bottom:34px}
+.hint{position:absolute;right:5%;bottom:26px;font-size:13px;color:#a9c8b6}
+
+/* about */
+.about{background:var(--mist)}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
+.about-text p{margin-top:16px;color:#55665d}
+.pillars{display:grid;gap:12px}
+.pillar{background:#fff;border:1px solid var(--line);border-left:5px solid var(--leaf);border-radius:10px;padding:18px 22px;transition:transform .25s}
+.pillar:hover{transform:translateX(6px)}
+.pillar strong{font-family:var(--serif);font-size:20px;color:var(--green)}
+.pillar p{color:var(--muted);font-size:15px}
+
+/* research explorer */
+.explorer{display:grid;grid-template-columns:340px 1fr;gap:28px;margin-top:44px;align-items:stretch}
+.tablist{display:flex;flex-direction:column;gap:6px}
+.tab{text-align:left;font:inherit;font-weight:500;padding:15px 18px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer;transition:all .2s}
+.tab:hover{border-color:var(--leaf)}
+.tab[aria-selected=true]{background:var(--green);color:#fff;border-color:var(--green);transform:translateX(6px)}
+.panel{background:var(--pond);color:#fff;border-radius:14px;padding:42px;position:relative;overflow:hidden;min-height:320px}
+.panel::after{content:"";position:absolute;right:-70px;bottom:-70px;width:260px;height:260px;border-radius:50%;border:2px solid rgba(182,224,122,.25);box-shadow:0 0 0 30px rgba(182,224,122,.06),0 0 0 70px rgba(182,224,122,.04)}
+.panel h3{font-family:var(--serif);font-size:30px;margin-bottom:14px;position:relative}
+.panel p{color:#d4e6da;max-width:520px;position:relative}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;position:relative}
+.chip{padding:6px 14px;border-radius:999px;background:rgba(182,224,122,.15);color:var(--lime);font-size:13px;font-weight:500}
+.panel-body{animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* projects */
+.projects{background:var(--mist)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 26px}
+.filter{font:inherit;font-size:14px;font-weight:500;padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;transition:all .2s}
+.filter[aria-pressed=true]{background:var(--green);color:#fff;border-color:var(--green)}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.project{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px;transition:box-shadow .25s,transform .25s}
+.project:hover{box-shadow:0 14px 34px rgba(11,46,35,.1);transform:translateY(-4px)}
+.project[hidden]{display:none}
+.project .tag{font-size:13px;font-weight:600;color:var(--leaf);margin-bottom:8px;display:block}
+.project h3{font-family:var(--serif);font-size:23px;color:var(--green);line-height:1.3;margin-bottom:12px}
+.project p{color:var(--muted);font-size:15px}
+
+/* pathway */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;position:relative}
+.step{padding:0 28px 0 0;position:relative}
+.step::before{content:"";position:absolute;top:19px;left:44px;right:0;height:2px;background:var(--line)}
+.step:last-child::before{display:none}
+.dot{width:40px;height:40px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:600;position:relative;margin-bottom:18px}
+.step h3{font-size:19px;color:var(--green);margin-bottom:8px}
+.step p{color:var(--muted);font-size:15px}
+
+/* vision */
+.vision{background:linear-gradient(135deg,var(--pond),var(--green));color:#fff;text-align:center}
+.vision h2{color:#fff;max-width:760px;margin:0 auto 20px}
+.vision p{max-width:720px;margin:auto;color:#d4e6da;font-size:18px}
+
+/* collab */
+.collab{background:var(--mist)}
+.collab-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;margin-top:38px;align-items:start}
+.collab-info h3{font-family:var(--serif);color:var(--green);font-size:24px;margin-bottom:10px}
+.collab-info p{color:var(--muted);margin:12px 0}
+.collab-info ul{list-style:none;margin-top:14px}
+.collab-info li{padding:10px 0 10px 28px;border-bottom:1px solid var(--line);position:relative;color:#47594f}
+.collab-info li::before{content:"";position:absolute;left:4px;top:19px;width:10px;height:10px;border-radius:50%;background:var(--lime);border:2px solid var(--leaf)}
+.form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:36px;box-shadow:0 10px 36px rgba(11,46,35,.06)}
+.form h3{font-family:var(--serif);color:var(--green);font-size:25px;margin-bottom:6px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.field input{width:100%;padding:13px 14px;border:1px solid #cfdacb;border-radius:8px;font:inherit;transition:border-color .2s,box-shadow .2s}
+.field input:focus{outline:none;border-color:var(--leaf);box-shadow:0 0 0 3px rgba(47,138,95,.18)}
+.field.bad input{border-color:#c0392b}
+.err{display:none;color:#c0392b;font-size:13px;margin-top:4px}
+.field.bad .err{display:block}
+.submit{width:100%;padding:15px;border:0;border-radius:8px;background:var(--green);color:#fff;font:inherit;font-weight:600;cursor:pointer;transition:background .2s}
+.submit:hover{background:var(--leaf)}
+.submit:disabled{opacity:.6;cursor:wait}
+.status{margin-top:16px;padding:14px 16px;border-radius:8px;font-size:15px;display:none}
+.status.ok{display:block;background:#e6f4dc;color:#2c5a1c}
+.status.fail{display:block;background:#fbe9e6;color:#8a2a1f}
+.status a{text-decoration:underline}
+.fine{font-size:12px;color:#83918a;margin-top:12px}
+
+/* contact */
+.contact{background:var(--pond);color:#fff}
+.contact h2{color:#fff}
+.contact .intro{color:#c8dccf}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:38px}
+.contact-info p{margin:12px 0;color:#d3e2d7;overflow-wrap:anywhere}
+.contact-info strong{color:var(--lime);font-weight:600}
+.contact-info a:hover{color:var(--lime)}
+.copy{font:inherit;font-size:12px;margin-left:8px;padding:3px 10px;border-radius:999px;border:1px solid #5b8570;background:none;color:#fff;cursor:pointer}
+.copy:hover{background:var(--lime);color:var(--pond)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.links a{padding:10px 18px;border:1px solid #5b8570;border-radius:999px;font-size:14px;transition:all .2s}
+.links a:hover{background:var(--lime);color:var(--pond);border-color:var(--lime)}
+.note{padding:30px;border:1px solid #3f6a55;border-radius:14px;align-self:center}
+.note h3{font-family:var(--serif);font-size:26px;color:var(--lime);margin-bottom:12px}
+.note p{color:#d3e2d7}
+
+footer{background:var(--deep);color:#a9bfb1;padding:28px 0;text-align:center;font-size:13px}
+footer p+p{margin-top:6px}
+
+#top{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;background:var(--green);color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:900;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{transform:translateY(-3px)}
+
+@media(max-width:900px){
+  .about-grid,.collab-grid,.contact-grid{grid-template-columns:1fr}
+  .explorer{grid-template-columns:1fr}
+  .tablist{flex-direction:row;flex-wrap:wrap}
+  .tab[aria-selected=true]{transform:none}
+}
+@media(max-width:700px){
+  section{padding:68px 0}
+  .menu-toggle{display:block}
+  .nav-links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:#fff;padding:16px 5%;box-shadow:0 12px 20px rgba(0,0,0,.08)}
+  .nav-links.open{display:flex}
+  .project-grid,.steps{grid-template-columns:1fr}
+  .step{padding:0 0 28px}.step::before{display:none}
+  .btn.ghost{margin:12px 0 0}
+  .hint{display:none}
+  .form,.panel{padding:26px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+/* themes: pigment palettes */
+[data-theme=blue]{--pond:#0a2540;--green:#14487a;--leaf:#2f7fc0;--lime:#8fd3f0;--mist:#edf3f9;--paper:#fafcfe;--line:#d6e2ee;--glow:#17508a;--deep:#071a2e}
+[data-theme=red]{--pond:#3a1510;--green:#8a2f1c;--leaf:#cf5a35;--lime:#ffb866;--mist:#f8efe9;--paper:#fdfaf7;--line:#ead9cf;--glow:#7a2a1a;--deep:#280e0a}
+body,header,.about,.projects,.collab{transition:background-color .4s}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--mx,70%) var(--my,40%),rgba(255,255,255,.13),transparent 60%);pointer-events:none}
+.themes{position:fixed;left:18px;bottom:22px;z-index:900;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 12px;box-shadow:0 6px 18px rgba(0,0,0,.15);font-size:12px;color:var(--muted)}
+.themes button{width:22px;height:22px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer;transition:transform .2s}
+.themes button:hover{transform:scale(1.2)}
+.themes button[aria-pressed=true]{box-shadow:0 0 0 2px var(--ink)}
+.panel-body{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;position:relative;z-index:1}
+.art svg{width:100%;height:auto;display:block;border-radius:10px;background:rgba(255,255,255,.05)}
+.art figure{margin:0}.art img{width:100%;height:230px;object-fit:cover;border-radius:10px;display:block}
+.art figcaption{font-size:11px;color:#a9c8b6;margin-top:6px}
+.pico{width:100%;height:130px;background:var(--pond);border-radius:10px;margin-bottom:18px;display:block}
+.project{will-change:transform}
+@media(max-width:700px){.panel-body{grid-template-columns:1fr}.themes span{display:none}}
 </style>
 </head>
-
 <body>
+<div id="progress"></div>
 
-<!-- NAVIGATION -->
-
-<header>
+<header id="hdr">
   <div class="container">
     <nav>
-      <a class="logo" href="#home">MICROALGAL POTENTIAL LAB</a>
-
-      <button class="menu-toggle"
-        aria-label="Toggle navigation"
-        aria-expanded="false"
-        onclick="toggleMenu()">☰</button>
-
+      <a class="logo" href="#home"><i></i>Microalgal Potential Lab</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
       <div class="nav-links" id="navLinks">
-        <a href="#home" onclick="closeMenu()">Home</a>
-        <a href="#about" onclick="closeMenu()">About</a>
-        <a href="#research" onclick="closeMenu()">Research</a>
-        <a href="#projects" onclick="closeMenu()">Projects</a>
-        <a href="#innovation" onclick="closeMenu()">Innovation</a>
-        <a href="#collaboration" onclick="closeMenu()">Collaborate</a>
-        <a href="#contact" onclick="closeMenu()">Contact</a>
+        <a href="#home">Home</a><a href="#about">About</a><a href="#research">Research</a>
+        <a href="#projects">Projects</a><a href="#innovation">Innovation</a>
+        <a href="#collaboration">Collaborate</a><a href="#contact">Contact</a>
       </div>
     </nav>
   </div>
 </header>
 
-<!-- HERO -->
-
+<main>
 <section class="hero" id="home">
+  <canvas id="cells" aria-hidden="true"></canvas>
   <div class="container">
     <div class="hero-content">
-
-      <div class="section-label">
-        SCIENCE · INNOVATION · SUSTAINABILITY
-      </div>
-
+      <div class="kicker" style="color:var(--lime)">Science, innovation and sustainability</div>
       <h1>Unlocking the Potential of Microalgae</h1>
-
-      <p class="hero-description">
-        Exploring the extraordinary biological and biotechnological
-        potential of microalgae and cyanobacteria to develop
-        innovative solutions for a sustainable future.
-      </p>
-
-      <p class="tagline">
-        Microalgae for a Greener Tomorrow —
-        Exploring Nature's Potential for Sustainable Innovation.
-      </p>
-
-      <a href="#research" class="btn">Explore Our Research →</a>
-
-      <a href="#collaboration" class="btn btn-outline">
-        Collaborate With Us
-      </a>
-
+      <p class="lead">Exploring the biological and biotechnological potential of microalgae and cyanobacteria to develop innovative solutions for a sustainable future.</p>
+      <p class="tag">Microalgae for a Greener Tomorrow: exploring nature's potential for sustainable innovation.</p>
+      <a href="#research" class="btn">Explore our research</a>
+      <a href="#collaboration" class="btn ghost">Collaborate with us</a>
     </div>
   </div>
+  <span class="hint">Move your cursor or tap to disturb the culture</span>
 </section>
-
-<!-- ABOUT -->
 
 <section class="about" id="about">
-  <div class="container">
-
-    <div class="about-grid">
-
-      <div class="about-text">
-        <div class="section-label">ABOUT THE LABORATORY</div>
-
-        <h2 class="section-title">
-          Exploring Nature Through Microalgal Science
-        </h2>
-
-        <p>
-          Microalgal Potential Laboratory is an independent
-          research identity dedicated to exploring the diverse
-          biological, biochemical and biotechnological potential
-          of microalgae and cyanobacteria.
-        </p>
-
-        <p>
-          Our interests span microalgal cultivation, physiology,
-          stress adaptation, bioactive metabolites, sustainable
-          agriculture, biostimulant development, environmental
-          applications and advanced analytical approaches.
-        </p>
-
-        <p>
-          We aim to connect fundamental scientific exploration
-          with innovative applications that contribute to
-          sustainable agriculture, environmental protection
-          and the development of bio-based technologies.
-        </p>
-      </div>
-
-      <div class="identity-card">
-        <h3>Our Research Philosophy</h3>
-
-        <p><strong>Discover:</strong> Explore the biological
-        diversity and hidden potential of microalgae.</p>
-
-        <p><strong>Understand:</strong> Investigate cellular,
-        biochemical and molecular processes.</p>
-
-        <p><strong>Innovate:</strong> Translate scientific
-        discoveries into sustainable applications.</p>
-
-        <p><strong>Collaborate:</strong> Connect researchers
-        and institutions across disciplines.</p>
-      </div>
-
+  <div class="container about-grid">
+    <div class="about-text">
+      <div class="kicker">About the laboratory</div>
+      <h2>Exploring nature through microalgal science</h2>
+      <p>Microalgal Potential Laboratory is an independent research identity dedicated to exploring the biological, biochemical and biotechnological potential of microalgae and cyanobacteria.</p>
+      <p>Our interests span microalgal cultivation, physiology, stress adaptation, bioactive metabolites, sustainable agriculture, biostimulant development, environmental applications and advanced analytical approaches.</p>
+      <p>We aim to connect fundamental scientific exploration with innovative applications that contribute to sustainable agriculture, environmental protection and the development of bio-based technologies.</p>
+    </div>
+    <div class="pillars" aria-label="Research philosophy">
+      <div class="pillar"><strong>Discover</strong><p>Explore the biological diversity and hidden potential of microalgae.</p></div>
+      <div class="pillar"><strong>Understand</strong><p>Investigate cellular, biochemical and molecular processes.</p></div>
+      <div class="pillar"><strong>Innovate</strong><p>Translate scientific discoveries into sustainable applications.</p></div>
+      <div class="pillar"><strong>Collaborate</strong><p>Connect researchers and institutions across disciplines.</p></div>
     </div>
   </div>
 </section>
 
-<!-- RESEARCH AREAS -->
-
-<section class="research" id="research">
+<section id="research">
   <div class="container">
-
-    <div class="section-label">OUR SCIENTIFIC INTERESTS</div>
-
-    <h2 class="section-title">Research Areas</h2>
-
-    <p class="section-intro">
-      Exploring diverse opportunities at the intersection
-      of microalgal science, biotechnology and sustainability.
-    </p>
-
-    <div class="research-grid">
-
-      <div class="research-card">
-        <div class="card-number">01</div>
-        <h3>Microalgal Biotechnology</h3>
-        <p>
-          Exploring microalgal diversity, physiology,
-          cultivation, biomass production and
-          biotechnological applications.
-        </p>
-      </div>
-
-      <div class="research-card">
-        <div class="card-number">02</div>
-        <h3>Biostimulants & Sustainable Agriculture</h3>
-        <p>
-          Developing microalgae-based biostimulants,
-          biofertilizers, plant growth enhancers and
-          biological crop protection solutions.
-        </p>
-      </div>
-
-      <div class="research-card">
-        <div class="card-number">03</div>
-        <h3>Bioactive Compounds</h3>
-        <p>
-          Discovering valuable metabolites, pigments,
-          lipids, peptides and other biologically
-          active compounds.
-        </p>
-      </div>
-
-      <div class="research-card">
-        <div class="card-number">04</div>
-        <h3>Environmental Biotechnology</h3>
-        <p>
-          Investigating wastewater valorisation,
-          resource recovery, bioremediation and
-          environmental applications.
-        </p>
-      </div>
-
-      <div class="research-card">
-        <div class="card-number">05</div>
-        <h3>Metabolomics & Proteomics</h3>
-        <p>
-          Understanding biological responses through
-          advanced analytical, molecular and
-          omics-based approaches.
-        </p>
-      </div>
-
-      <div class="research-card">
-        <div class="card-number">06</div>
-        <h3>Stress Physiology & Adaptation</h3>
-        <p>
-          Exploring how environmental conditions
-          influence microalgal growth, metabolism,
-          biochemical composition and adaptation.
-        </p>
-      </div>
-
+    <div class="kicker">Our scientific interests</div>
+    <h2>Research areas</h2>
+    <p class="intro">Select a topic to see what it covers.</p>
+    <div class="explorer">
+      <div class="tablist" role="tablist" aria-label="Research areas" id="tabs"></div>
+      <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
     </div>
   </div>
 </section>
-
-<!-- PROJECTS -->
 
 <section class="projects" id="projects">
   <div class="container">
-
-    <div class="section-label">RESEARCH & DEVELOPMENT</div>
-
-    <h2 class="section-title">Research Projects & Explorations</h2>
-
-    <p class="section-intro">
-      Exploring research directions that connect
-      microalgal biology with sustainable innovation.
-    </p>
-
+    <div class="kicker">Research and development</div>
+    <h2>Research projects and explorations</h2>
+    <p class="intro">Research directions that connect microalgal biology with sustainable innovation.</p>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="filter" data-f="all" aria-pressed="true">All</button>
+      <button class="filter" data-f="agri" aria-pressed="false">Agriculture</button>
+      <button class="filter" data-f="env" aria-pressed="false">Environment</button>
+      <button class="filter" data-f="mol" aria-pressed="false">Molecular</button>
+    </div>
     <div class="project-grid">
-
-      <article class="project-card">
-        <span class="project-tag">BIOLOGICAL CROP PROTECTION</span>
-        <h3>Microalgal Biofungicides</h3>
-        <p>
-          Exploring microalgal metabolites and their
-          potential applications in biological control
-          of plant pathogenic fungi as sustainable
-          alternatives to conventional fungicides.
-        </p>
-      </article>
-
-      <article class="project-card">
-        <span class="project-tag">SUSTAINABLE AGRICULTURE</span>
-        <h3>Microalgal Biostimulants</h3>
-        <p>
-          Investigating the nutritional, biochemical
-          and physiological potential of microalgal
-          biomass for developing innovative
-          agricultural biostimulant formulations.
-        </p>
-      </article>
-
-      <article class="project-card">
-        <span class="project-tag">BIORESOURCE UTILISATION</span>
-        <h3>Wastewater-Based Microalgal Cultivation</h3>
-        <p>
-          Exploring wastewater as an alternative
-          cultivation resource for microalgal biomass
-          production, nutrient recovery and
-          environmental sustainability.
-        </p>
-      </article>
-
-      <article class="project-card">
-        <span class="project-tag">MOLECULAR EXPLORATION</span>
-        <h3>Bioactive Metabolites & Molecular Interactions</h3>
-        <p>
-          Investigating microalgal metabolites through
-          chromatographic analysis, metabolomics,
-          molecular docking and biological evaluation.
-        </p>
-      </article>
-
+      <article class="project" data-c="agri"><span class="tag">Biological crop protection</span><h3>Microalgal biofungicides</h3><p>Exploring microalgal metabolites and their potential applications in biological control of plant pathogenic fungi as sustainable alternatives to conventional fungicides.</p></article>
+      <article class="project" data-c="agri"><span class="tag">Sustainable agriculture</span><h3>Microalgal biostimulants</h3><p>Investigating the nutritional, biochemical and physiological potential of microalgal biomass for developing innovative agricultural biostimulant formulations.</p></article>
+      <article class="project" data-c="env"><span class="tag">Bioresource utilisation</span><h3>Wastewater-based microalgal cultivation</h3><p>Exploring wastewater as an alternative cultivation resource for microalgal biomass production, nutrient recovery and environmental sustainability.</p></article>
+      <article class="project" data-c="mol"><span class="tag">Molecular exploration</span><h3>Bioactive metabolites and molecular interactions</h3><p>Investigating microalgal metabolites through chromatographic analysis, metabolomics, molecular docking and biological evaluation.</p></article>
     </div>
   </div>
 </section>
 
-<!-- INNOVATION -->
-
-<section class="innovation" id="innovation">
+<section id="innovation">
   <div class="container">
-
-    <div class="section-label">BEYOND DISCOVERY</div>
-
-    <h2 class="section-title">From Research to Sustainable Innovation</h2>
-
-    <p class="section-intro">
-      Exploring ways to translate microalgal discoveries
-      into meaningful biological, agricultural and
-      environmental applications.
-    </p>
-
-    <div class="innovation-grid">
-
-      <div class="innovation-card">
-        <h3>01. Sustainable Products</h3>
-        <p>
-          Exploring biomass-based formulations,
-          agricultural biostimulants and
-          value-added biological products.
-        </p>
-      </div>
-
-      <div class="innovation-card">
-        <h3>02. Green Biotechnology</h3>
-        <p>
-          Connecting microalgal cultivation,
-          biological resource recovery and
-          environmentally responsible technologies.
-        </p>
-      </div>
-
-      <div class="innovation-card">
-        <h3>03. Scientific Collaboration</h3>
-        <p>
-          Encouraging interdisciplinary research,
-          knowledge exchange and partnerships
-          between academia and industry.
-        </p>
-      </div>
-
+    <div class="kicker">Beyond discovery</div>
+    <h2>From research to sustainable innovation</h2>
+    <p class="intro">How microalgal discoveries can become meaningful biological, agricultural and environmental applications.</p>
+    <div class="steps">
+      <div class="step"><div class="dot">1</div><h3>Sustainable products</h3><p>Exploring biomass-based formulations, agricultural biostimulants and value-added biological products.</p></div>
+      <div class="step"><div class="dot">2</div><h3>Green biotechnology</h3><p>Connecting microalgal cultivation, biological resource recovery and environmentally responsible technologies.</p></div>
+      <div class="step"><div class="dot">3</div><h3>Scientific collaboration</h3><p>Encouraging interdisciplinary research, knowledge exchange and partnerships between academia and industry.</p></div>
     </div>
   </div>
 </section>
-
-<!-- VISION -->
 
 <section class="vision">
   <div class="container">
-
-    <div class="section-label">OUR VISION</div>
-
-    <h2 class="section-title">
-      Small Organisms. Extraordinary Possibilities.
-    </h2>
-
-    <p>
-      We believe microalgae hold enormous potential
-      for addressing emerging challenges in agriculture,
-      biotechnology and environmental sustainability.
-      Through scientific curiosity, research and collaboration,
-      we aim to explore this potential and contribute
-      to a greener tomorrow.
-    </p>
-
+    <div class="kicker" style="color:var(--lime)">Our vision</div>
+    <h2>Small organisms. Extraordinary possibilities.</h2>
+    <p>We believe microalgae hold enormous potential for addressing emerging challenges in agriculture, biotechnology and environmental sustainability. Through scientific curiosity, research and collaboration, we aim to explore this potential and contribute to a greener tomorrow.</p>
   </div>
 </section>
 
-<!-- COLLABORATION FORM -->
-
-<section class="collaboration" id="collaboration">
+<section class="collab" id="collaboration">
   <div class="container">
-
-    <div class="section-label">LET'S WORK TOGETHER</div>
-
-    <h2 class="section-title">Collaborate With Us</h2>
-
-    <p class="section-intro">
-      Have a research idea, scientific expertise or an
-      opportunity for collaboration? We welcome connections
-      with researchers, students, academic institutions
-      and industry professionals.
-    </p>
-
+    <div class="kicker">Let's work together</div>
+    <h2>Collaborate with us</h2>
+    <p class="intro">Have a research idea, scientific expertise or an opportunity for collaboration? We welcome connections with researchers, students, academic institutions and industry professionals.</p>
     <div class="collab-grid">
-
       <div class="collab-info">
-
-        <h3 style="color:var(--green);font-size:23px;">
-          Let's Create Something Meaningful
-        </h3>
-
-        <p>
-          We are interested in connecting with individuals
-          and organisations working across microalgal
-          biotechnology, plant science, sustainable
-          agriculture, environmental biotechnology,
-          analytical sciences and related disciplines.
-        </p>
-
+        <h3>Let's create something meaningful</h3>
+        <p>We are interested in connecting with individuals and organisations working across microalgal biotechnology, plant science, sustainable agriculture, environmental biotechnology, analytical sciences and related disciplines.</p>
         <p>Potential collaboration opportunities include:</p>
-
         <ul>
           <li>Joint research projects and publications</li>
           <li>International research collaborations</li>
@@ -1016,215 +320,264 @@ footer a {
           <li>Biotechnology and product development</li>
           <li>Interdisciplinary research initiatives</li>
         </ul>
-
       </div>
-
-      <div class="collab-form">
-
-        <h3>Collaboration Application</h3>
-
-        <p style="color:var(--muted);font-size:14px;margin-bottom:22px;">
-          Fill in your details and share your interest
-          in collaborating.
-        </p>
-
-        <form action="https://formsubmit.co/bhardwaj.et.al@gmail.com"
-              method="POST">
-
-          <input type="hidden" name="_subject"
-                 value="New Research Collaboration Inquiry - Microalgal Potential Laboratory">
-
-          <input type="hidden" name="_template"
-                 value="table">
-
-          <input type="hidden" name="_captcha"
-                 value="true">
-
-          <input type="text" name="_honey"
-                 style="display:none">
-
-          <div class="form-group">
-            <label for="name">Full Name *</label>
-            <input type="text" id="name" name="Name"
-                   placeholder="Enter your full name"
-                   required>
-          </div>
-
-          <div class="form-group">
-            <label for="specialization">Specialization *</label>
-            <input type="text" id="specialization"
-                   name="Specialization"
-                   placeholder="Your research specialization"
-                   required>
-          </div>
-
-          <div class="form-group">
-            <label for="university">University / Institution *</label>
-            <input type="text" id="university"
-                   name="University"
-                   placeholder="Enter your institution"
-                   required>
-          </div>
-
-          <div class="form-group">
-            <label for="email">Contact Email *</label>
-            <input type="email" id="email"
-                   name="Email"
-                   placeholder="Your professional email"
-                   required>
-          </div>
-
-          <button type="submit" class="submit-btn">
-            Submit Collaboration Request →
-          </button>
-
-          <p style="font-size:12px;color:#89958d;margin-top:14px;">
-            Your information will be submitted for
-            research collaboration communication.
-          </p>
-
+      <div class="form">
+        <h3>Collaboration application</h3>
+        <p style="color:var(--muted);font-size:14px;margin-bottom:22px">Share your details and your interest in collaborating.</p>
+        <form id="cform" action="https://formsubmit.co/bhardwaj.et.al@gmail.com" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="New Research Collaboration Inquiry - Microalgal Potential Laboratory">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="true">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="field"><label for="name">Full name *</label><input type="text" id="name" name="Name" placeholder="Enter your full name" autocomplete="name" required><span class="err">Please enter your full name.</span></div>
+          <div class="field"><label for="specialization">Specialization *</label><input type="text" id="specialization" name="Specialization" placeholder="Your research specialization" required><span class="err">Please enter your specialization.</span></div>
+          <div class="field"><label for="university">University / institution *</label><input type="text" id="university" name="University" placeholder="Enter your institution" autocomplete="organization" required><span class="err">Please enter your institution.</span></div>
+          <div class="field"><label for="email">Contact email *</label><input type="email" id="email" name="Email" placeholder="Your professional email" autocomplete="email" required><span class="err">Please enter a valid email address.</span></div>
+          <button type="submit" class="submit" id="sbtn">Send collaboration request</button>
+          <div class="status" id="status" role="status"></div>
+          <p class="fine">Your information is used only to reply about research collaboration.</p>
         </form>
-
       </div>
     </div>
   </div>
 </section>
-
-<!-- CONTACT -->
 
 <section class="contact" id="contact">
   <div class="container">
-
-    <div class="section-label">GET IN TOUCH</div>
-
-    <h2 class="section-title">Contact</h2>
-
-    <p class="section-intro">
-      Interested in scientific discussions, research
-      collaborations or exploring new opportunities?
-      Let's connect.
-    </p>
-
+    <div class="kicker" style="color:var(--lime)">Get in touch</div>
+    <h2>Contact</h2>
+    <p class="intro">Interested in scientific discussions, research collaborations or new opportunities? Let's connect.</p>
     <div class="contact-grid">
-
       <div class="contact-info">
-
         <p><strong>Name:</strong> Rupesh Bhardwaj</p>
-
-        <p><strong>Research Identity:</strong>
-          Microalgal Potential Laboratory
-        </p>
-
-        <p>
-          <strong>Email:</strong>
-          <a href="mailto:bhardwaj.et.al@gmail.com">
-            bhardwaj.et.al@gmail.com
-          </a>
-        </p>
-
-        <p>
-          <strong>ORCID:</strong>
-          <a href="https://orcid.org/0009-0009-1212-4610"
-             target="_blank" rel="noopener">
-            0009-0009-1212-4610
-          </a>
-        </p>
-
-        <div class="profile-links">
-
-          <a href="https://www.linkedin.com/in/rupesh-bhardwaj-442365303/"
-             target="_blank" rel="noopener">
-            LinkedIn ↗
-          </a>
-
-          <a href="https://scholar.google.com/citations?user=pPhs9xgAAAAJ&hl=en"
-             target="_blank" rel="noopener">
-            Google Scholar ↗
-          </a>
-
-          <a href="https://orcid.org/0009-0009-1212-4610"
-             target="_blank" rel="noopener">
-            ORCID ↗
-          </a>
-
+        <p><strong>Research identity:</strong> Microalgal Potential Laboratory</p>
+        <p><strong>Email:</strong> <a href="mailto:bhardwaj.et.al@gmail.com">bhardwaj.et.al@gmail.com</a><button class="copy" id="copy" type="button">Copy</button></p>
+        <p><strong>ORCID:</strong> <a href="https://orcid.org/0009-0009-1212-4610" target="_blank" rel="noopener">0009-0009-1212-4610</a></p>
+        <div class="links">
+          <a href="https://www.linkedin.com/in/rupesh-bhardwaj-442365303/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://scholar.google.com/citations?user=pPhs9xgAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
+          <a href="https://orcid.org/0009-0009-1212-4610" target="_blank" rel="noopener">ORCID ↗</a>
         </div>
-
       </div>
-
-      <div class="contact-note">
-
+      <div class="note">
         <h3>Connect. Discover. Collaborate.</h3>
-
-        <p>
-          Whether you are a researcher, academic,
-          student, institution or industry professional,
-          we welcome meaningful scientific conversations
-          and opportunities to work together.
-        </p>
-
-        <p style="margin-top:20px;">
-          <a class="btn"
-             href="mailto:bhardwaj.et.al@gmail.com">
-            Send an Email →
-          </a>
-        </p>
-
+        <p>Whether you are a researcher, academic, student, institution or industry professional, we welcome meaningful scientific conversations and opportunities to work together.</p>
+        <p style="margin-top:20px"><a class="btn" href="mailto:bhardwaj.et.al@gmail.com">Send an email</a></p>
       </div>
-
     </div>
   </div>
 </section>
-
-<!-- FOOTER -->
+</main>
 
 <footer>
   <div class="container">
-
-    <p>
-      © <span id="year"></span>
-      Microalgal Potential Laboratory.
-      All Rights Reserved.
-    </p>
-
-    <p style="margin-top:8px;">
-      Microalgae for a Greener Tomorrow —
-      Exploring Nature's Potential for Sustainable Innovation.
-    </p>
-
-    <p style="margin-top:8px;">
-      Independent Research Identity | Rupesh Bhardwaj
-    </p>
-
+    <p>© <span id="year"></span> Microalgal Potential Laboratory. All rights reserved.</p>
+    <p>Microalgae for a Greener Tomorrow: exploring nature's potential for sustainable innovation.</p>
+    <p>Independent Research Identity | Rupesh Bhardwaj</p>
   </div>
 </footer>
 
-<!-- JAVASCRIPT -->
+<div class="themes" role="group" aria-label="Pigment theme"><span>Pigment theme</span>
+  <button data-t="green" aria-label="Chlorophyll green" title="Chlorophyll" style="background:#2f8a5f" aria-pressed="true"></button>
+  <button data-t="blue" aria-label="Phycocyanin blue" title="Phycocyanin" style="background:#2f7fc0" aria-pressed="false"></button>
+  <button data-t="red" aria-label="Astaxanthin red" title="Astaxanthin" style="background:#cf5a35" aria-pressed="false"></button>
+</div>
+<button id="top" aria-label="Back to top">↑</button>
 
 <script>
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+$('#year').textContent=new Date().getFullYear();
 
-function toggleMenu() {
-  const menu = document.getElementById("navLinks");
-  const button = document.querySelector(".menu-toggle");
+/* mobile menu */
+const menu=$('#navLinks'), toggle=$('.menu-toggle');
+toggle.onclick=()=>toggle.setAttribute('aria-expanded',menu.classList.toggle('open'));
+$$('a',menu).forEach(a=>a.onclick=()=>{menu.classList.remove('open');toggle.setAttribute('aria-expanded','false')});
 
-  menu.classList.toggle("active");
-
-  button.setAttribute(
-    "aria-expanded",
-    menu.classList.contains("active")
-  );
+/* scroll: progress bar, header shadow, back-to-top */
+const bar=$('#progress'), hdr=$('#hdr'), topBtn=$('#top');
+function onScroll(){
+  const h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+  bar.style.width=(max>0?h.scrollTop/max*100:0)+'%';
+  hdr.classList.toggle('scrolled',h.scrollTop>10);
+  topBtn.classList.toggle('show',h.scrollTop>700);
 }
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+topBtn.onclick=()=>scrollTo({top:0});
 
-function closeMenu() {
-  document.getElementById("navLinks").classList.remove("active");
+/* scroll-spy */
+const links=$$('.nav-links a');
+const spy=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}
+}),{rootMargin:'-45% 0px -50% 0px'});
+$$('main section[id]').forEach(s=>spy.observe(s));
 
-  document.querySelector(".menu-toggle")
-    .setAttribute("aria-expanded", "false");
+/* research explorer */
+const areas=[
+ {t:'Microalgal biotechnology',d:'Exploring microalgal diversity, physiology, cultivation, biomass production and biotechnological applications.',k:['Diversity','Cultivation','Biomass','Applications']},
+ {t:'Biostimulants and sustainable agriculture',d:'Developing microalgae-based biostimulants, biofertilizers, plant growth enhancers and biological crop protection solutions.',k:['Biostimulants','Biofertilizers','Plant growth','Crop protection']},
+ {t:'Bioactive compounds',d:'Discovering valuable metabolites, pigments, lipids, peptides and other biologically active compounds.',k:['Metabolites','Pigments','Lipids','Peptides']},
+ {t:'Environmental biotechnology',d:'Investigating wastewater valorisation, resource recovery, bioremediation and environmental applications.',k:['Wastewater','Resource recovery','Bioremediation']},
+ {t:'Metabolomics and proteomics',d:'Understanding biological responses through advanced analytical, molecular and omics-based approaches.',k:['Metabolomics','Proteomics','Analytical methods']},
+ {t:'Stress physiology and adaptation',d:'Exploring how environmental conditions influence microalgal growth, metabolism, biochemical composition and adaptation.',k:['Growth','Metabolism','Composition','Adaptation']}
+];
+const tabs=$('#tabs'), panel=$('#panel');
+/* Optional real photos: add one entry per research area (0-5), e.g.
+   PHOTOS[0]={src:'https://upload.wikimedia.org/...',alt:'Chlorella under a microscope',credit:'Author, CC BY-SA, via Wikimedia Commons'};
+   Entries left empty show the built-in illustration instead. */
+const PHOTOS=[];
+const L='var(--lime)';
+const cell=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${L}" fill-opacity=".16" stroke="${L}" stroke-width="2"/><circle cx="${x-r*.25}" cy="${y+r*.1}" r="${r*.45}" fill="${L}" fill-opacity=".5"/><circle cx="${x+r*.35}" cy="${y-r*.3}" r="${r*.16}" fill="#fff" fill-opacity=".7"/>`;
+const hex=(x,y,r)=>`<polygon points="${[0,1,2,3,4,5].map(i=>(x+r*Math.cos(i*1.047)).toFixed(1)+','+(y+r*Math.sin(i*1.047)).toFixed(1)).join(' ')}" fill="none" stroke="${L}" stroke-width="2.5"/>`;
+const svg=b=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke-linecap="round">${b}</svg>`;
+const ART=[
+ ()=>svg(`${cell(150,160,52)}${cell(280,100,30)}${cell(300,210,38)}<path d="M135 110q-14-30 6-52M165 110q16-28-4-50M275 72q-10-20 4-34M290 172q24-20 40-4" stroke="${L}" stroke-width="2.5"/>`),
+ ()=>svg(`<path d="M20 230h360" stroke="${L}" stroke-opacity=".5" stroke-width="3"/><path d="M200 230V120" stroke="${L}" stroke-width="5"/><path d="M200 150q-70-10-80-70 60 0 80 70zM200 130q70-10 80-70-60 0-80 70z" fill="${L}" fill-opacity=".25" stroke="${L}" stroke-width="3"/><path d="M200 230q-30 20-60 14M200 230q30 20 70 10" stroke="${L}" stroke-width="3"/>${cell(110,255,12)}${cell(150,270,9)}${cell(260,262,11)}${cell(310,248,8)}`),
+ ()=>svg(`${hex(120,110,42)}${hex(194,110,42)}${hex(157,175,42)}${hex(290,190,34)}<path d="M236 130l24 38" stroke="${L}" stroke-width="2.5" stroke-dasharray="5 6"/><circle cx="330" cy="80" r="14" fill="${L}"/><circle cx="60" cy="210" r="10" fill="${L}" fill-opacity=".6"/>`),
+ ()=>svg(`<path d="M0 120q50-30 100 0t100 0 100 0 100 0" stroke="${L}" stroke-width="3"/><path d="M0 170q50-30 100 0t100 0 100 0 100 0" stroke="${L}" stroke-opacity=".6" stroke-width="3"/><path d="M0 220q50-30 100 0t100 0 100 0 100 0" stroke="${L}" stroke-opacity=".35" stroke-width="3"/><path d="M200 30q36 50 0 80-36-30 0-80z" fill="${L}" fill-opacity=".3" stroke="${L}" stroke-width="3"/>${cell(90,150,16)}${cell(300,200,20)}${cell(230,255,12)}`),
+ ()=>svg(`<path d="M20 250h360M20 250V40" stroke="${L}" stroke-opacity=".5" stroke-width="2"/><path d="M30 245l50-8 20-70 20 70 40-6 25-130 25 130 45-4 18-50 18 50 60-6" stroke="${L}" stroke-width="3" stroke-linejoin="round"/>${[[100,150],[185,95],[250,125],[338,90]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="${L}"/>`).join('')}`),
+ ()=>svg(`<circle cx="320" cy="70" r="28" fill="${L}" fill-opacity=".3" stroke="${L}" stroke-width="3"/><path d="M320 20v-12M320 132v-12M262 70h-12M390 70h-12M277 27l-8-8M363 113l-8-8M363 27l8-8M277 113l-8 8" stroke="${L}" stroke-width="3"/>${cell(150,180,56)}<path d="M80 110l30 20M70 190h-30M85 260l25-25M230 250l30 24M240 130l32-20" stroke="${L}" stroke-opacity=".6" stroke-width="3"/>`)
+];
+areas.forEach((a,i)=>{
+  const b=document.createElement('button');
+  b.className='tab';b.role='tab';b.id='tab'+i;b.textContent=a.t;
+  b.setAttribute('aria-selected',i===0);b.setAttribute('aria-controls','panel');
+  b.onclick=()=>show(i);
+  b.onkeydown=e=>{
+    const n={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];
+    if(n){e.preventDefault();const j=(i+n+areas.length)%areas.length;show(j);$('#tab'+j).focus()}
+  };
+  tabs.appendChild(b);
+});
+function show(i){
+  $$('.tab').forEach((b,j)=>b.setAttribute('aria-selected',i===j));
+  panel.setAttribute('aria-labelledby','tab'+i);
+  const a=areas[i];
+  panel.innerHTML='<div class="panel-body"><div class="txt"><h3></h3><p></p><div class="chips"></div></div><div class="art"></div></div>';
+  $('h3',panel).textContent=a.t;$('p',panel).textContent=a.d;
+  $('.chips',panel).innerHTML=a.k.map(x=>'<span class="chip">'+x+'</span>').join('');
+  const ph=PHOTOS[i],art=$('.art',panel);
+  if(ph){const f=document.createElement('figure'),im=new Image();im.src=ph.src;im.alt=ph.alt||a.t;im.loading='lazy';
+    const c=document.createElement('figcaption');c.textContent=ph.credit||'';f.append(im,c);art.append(f)}
+  else art.innerHTML=ART[i]();
 }
+show(0);
 
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+/* project filter */
+$$('.filter').forEach(b=>b.onclick=()=>{
+  $$('.filter').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $$('.project').forEach(p=>p.hidden=!(b.dataset.f==='all'||p.dataset.c===b.dataset.f));
+});
 
+/* collaboration form: validation + in-page submit */
+const form=$('#cform'), status=$('#status'), sbtn=$('#sbtn');
+function validate(el){
+  const ok=el.type==='email'?/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim()):el.value.trim().length>1;
+  el.closest('.field').classList.toggle('bad',!ok);return ok;
+}
+$$('.field input',form).forEach(i=>{i.addEventListener('blur',()=>validate(i));i.addEventListener('input',()=>i.closest('.field').classList.remove('bad'))});
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const all=$$('.field input',form).map(validate);
+  if(all.includes(false)){$('.field.bad input',form).focus();return}
+  sbtn.disabled=true;sbtn.textContent='Sending…';status.className='status';
+  try{
+    const fd=new FormData(form);fd.set('_captcha','false');
+    const r=await fetch('https://formsubmit.co/ajax/bhardwaj.et.al@gmail.com',{method:'POST',headers:{Accept:'application/json'},body:fd});
+    if(!r.ok)throw 0;
+    form.reset();status.className='status ok';
+    status.textContent='Thank you. Your request was sent, and you will hear back by email.';
+  }catch(_){
+    status.className='status fail';
+    status.innerHTML='The request could not be sent. Please try again or email <a href="mailto:bhardwaj.et.al@gmail.com">bhardwaj.et.al@gmail.com</a>.';
+  }
+  sbtn.disabled=false;sbtn.textContent='Send collaboration request';
+});
+
+/* copy email */
+$('#copy').onclick=async function(){
+  try{await navigator.clipboard.writeText('bhardwaj.et.al@gmail.com');this.textContent='Copied'}catch(_){this.textContent='Press Ctrl+C'}
+  setTimeout(()=>this.textContent='Copy',1800);
+};
+
+/* hero: living microalgae culture */
+(function(){
+  const c=$('#cells'), x=c.getContext('2d'), hero=$('.hero');
+  const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let W,H,cells=[],mouse={x:-999,y:-999},run=true;
+  let cols=['#b6e07a','#7cc48a','#3fa070','#d6f0a0'];
+  window.setCells=c=>{cols=c;cells.forEach(q=>q.col=cols[Math.random()*cols.length|0])};
+  function size(){
+    const d=Math.min(devicePixelRatio||1,2);
+    W=hero.clientWidth;H=hero.clientHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
+  }
+  function make(px,py){
+    const r=6+Math.random()*18;
+    return{x:px??Math.random()*W,y:py??Math.random()*H,r,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4,
+      col:cols[Math.random()*cols.length|0],ph:Math.random()*6.28,n:2+(Math.random()*3|0)};
+  }
+  function init(){size();const n=Math.min(70,Math.round(W*H/16000));cells=Array.from({length:n},()=>make())}
+  function draw(t){
+    x.clearRect(0,0,W,H);
+    for(const q of cells){
+      if(!still){
+        const dx=q.x-mouse.x,dy=q.y-mouse.y,d=Math.hypot(dx,dy);
+        if(d<130){q.vx+=dx/d*.12;q.vy+=dy/d*.12}
+        q.vx*=.985;q.vy*=.985;
+        q.vx+=Math.sin(t/2200+q.ph)*.004;q.vy+=Math.cos(t/2600+q.ph)*.004;
+        q.x+=q.vx;q.y+=q.vy;
+        if(q.x<-30)q.x=W+30;if(q.x>W+30)q.x=-30;if(q.y<-30)q.y=H+30;if(q.y>H+30)q.y=-30;
+      }
+      const pr=q.r*(1+.05*Math.sin(t/900+q.ph));
+      x.globalAlpha=.16;x.fillStyle=q.col;x.beginPath();x.arc(q.x,q.y,pr,0,6.283);x.fill();
+      x.globalAlpha=.45;x.strokeStyle=q.col;x.lineWidth=1.2;x.stroke();
+      x.globalAlpha=.5;x.fillStyle=q.col;
+      for(let i=0;i<q.n;i++){const a=i/q.n*6.283+t/4000+q.ph;
+        x.beginPath();x.arc(q.x+Math.cos(a)*pr*.4,q.y+Math.sin(a)*pr*.4,pr*.14,0,6.283);x.fill()}
+    }
+    x.globalAlpha=1;
+    if(run&&!still)requestAnimationFrame(draw);
+  }
+  init();requestAnimationFrame(draw);
+  addEventListener('resize',()=>{init();if(still)draw(0)});
+  hero.addEventListener('pointermove',e=>{const b=c.getBoundingClientRect();hero.style.setProperty('--mx',(e.clientX-b.left)+'px');hero.style.setProperty('--my',(e.clientY-b.top)+'px');mouse.x=e.clientX-b.left;mouse.y=e.clientY-b.top});
+  hero.addEventListener('pointerleave',()=>mouse.x=mouse.y=-999);
+  hero.addEventListener('pointerdown',e=>{
+    if(e.target.closest('a'))return;
+    const b=c.getBoundingClientRect();
+    for(let i=0;i<4;i++)cells.push(make(e.clientX-b.left,e.clientY-b.top));
+    if(cells.length>110)cells.splice(0,cells.length-110);
+  });
+  new IntersectionObserver(([e])=>{const was=run;run=e.isIntersecting;if(run&&!was&&!still)requestAnimationFrame(draw)}).observe(hero);
+})();
+
+/* project illustrations + 3D tilt */
+$$('.project').forEach((p,i)=>{
+  p.insertAdjacentHTML('afterbegin',ART[[1,0,3,2][i]]().replace('<svg','<svg class="pico"'));
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  p.addEventListener('pointermove',e=>{
+    const b=p.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;
+    p.style.transform=`perspective(800px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-4px)`;
+  });
+  p.addEventListener('pointerleave',()=>p.style.transform='');
+});
+
+/* pigment themes */
+const THEMES={
+  green:{c:['#b6e07a','#7cc48a','#3fa070','#d6f0a0'],m:'#0b2e23'},
+  blue:{c:['#8fd3f0','#5aa9e0','#3a82c4','#c4ecfa'],m:'#0a2540'},
+  red:{c:['#ffb866','#ff8a5c','#e0603a','#ffd9a8'],m:'#3a1510'}
+};
+function setTheme(t){
+  if(!THEMES[t])t='green';
+  document.documentElement.dataset.theme=t;
+  $$('.themes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));
+  $('meta[name=theme-color]').content=THEMES[t].m;
+  window.setCells&&window.setCells(THEMES[t].c);
+  try{localStorage.setItem('mpl-theme',t)}catch(_){}
+}
+$$('.themes button').forEach(b=>b.onclick=()=>setTheme(b.dataset.t));
+let saved='green';try{saved=localStorage.getItem('mpl-theme')||'green'}catch(_){}
+setTheme(saved);
 </script>
-
 </body>
 </html>
