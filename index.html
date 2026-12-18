@@ -420,17 +420,24 @@ img {
   padding: 100px 0;
 }
 
+.researchers-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+
 .profile-card {
-  max-width: 1050px;
-  margin: 35px auto 0;
-  padding: 45px;
+  min-width: 0;
+  padding: 35px;
   background: var(--light);
   border: 1px solid var(--border);
   border-radius: 10px;
-  display: grid;
-  grid-template-columns: 1fr 1.3fr;
-  gap: 40px;
-  align-items: center;
+}
+
+.profile-description {
+  margin-top: 16px;
+  line-height: 1.8;
 }
 
 .profile-label {
@@ -683,8 +690,11 @@ footer a {
   }
 
   .about-layout,
-  .profile-card,
   .collaboration-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .researchers-grid {
     grid-template-columns: 1fr;
   }
 
@@ -794,7 +804,7 @@ footer a {
     <a href="#research">Research</a>
     <a href="#innovation">Innovation</a>
     <a href="#publications">Publications</a>
-    <a href="#researcher">Rupesh Bhardwaj</a>
+    <a href="#researchers">Researchers</a>
     <a href="#collaboration">Collaborate</a>
     <a href="#contact">Contact</a>
   </div>
@@ -1083,101 +1093,100 @@ footer a {
   </div>
 </section>
 
-<!-- RESEARCHER PROFILE -->
+<!-- RESEARCHER PROFILES -->
 
-<section class="researcher-profile" id="researcher">
+<section class="researcher-profile" id="researchers">
   <div class="container">
 
     <div class="kicker">SCIENTIFIC NETWORK & ACADEMIC IDENTITY</div>
     <h2 class="section-heading">Meet Our Researchers</h2>
 
     <p class="section-intro">
-      Connect with Rupesh Bhardwaj and explore his academic
-      contributions, research interests and scientific network.
+      Connect with our researchers and explore their academic
+      contributions, research interests and scientific networks.
     </p>
 
-    <div class="profile-card">
+    <div class="researchers-grid">
 
-      <div>
+      <!-- RUPESH BHARDWAJ -->
+      <article class="profile-card">
         <div class="profile-label">RESEARCHER & SCIENTIFIC CONTRIBUTOR</div>
-
         <h3>Rupesh Bhardwaj</h3>
-            <p class="researcher-position">
-                School of Basic Science | Department of Botany
-            </p>
 
-            <p class="researcher-affiliation">
-                Central University of Punjab, India
-            </p>
-        <p>
+        <p class="researcher-position">
+          School of Basic Science | Department of Botany
+        </p>
+        <p class="researcher-affiliation">
+          Central University of Punjab, India
+        </p>
+
+        <p class="profile-description">
           Research interests include microalgal biotechnology,
           sustainable agriculture, biostimulant development,
           bioactive metabolites, environmental biotechnology
           and integrated omics approaches.
         </p>
 
-        <p style="margin-top:15px">
-          Exploring the potential of microalgae and
-          cyanobacteria for sustainable innovation.
+        <div class="profile-links">
+          <a href="mailto:bhardwaj.et.al@gmail.com">
+            <span class="social-icon">✉</span>
+            <span>Email<br>Contact Rupesh</span>
+          </a>
+
+          <a href="https://orcid.org/0009-0009-1212-4610"
+             target="_blank" rel="noopener noreferrer">
+            <span class="social-icon">iD</span>
+            <span>ORCID<br>Research Identity</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/rupesh-bhardwaj-442365303/"
+             target="_blank" rel="noopener noreferrer">
+            <span class="social-icon">in</span>
+            <span>LinkedIn<br>Professional Profile</span>
+          </a>
+
+          <a href="https://scholar.google.com/citations?user=pPhs9xgAAAAJ&hl=en"
+             target="_blank" rel="noopener noreferrer">
+            <span class="social-icon">G</span>
+            <span>Google Scholar<br>Publications & Citations</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- DR. PRASHANT SWAPNIL -->
+      <article class="profile-card">
+        <div class="profile-label">FACULTY MEMBER & RESEARCHER</div>
+        <h3>Dr. Prashant Swapnil</h3>
+
+        <p class="researcher-position">
+          School of Basic Science | Department of Botany
         </p>
-      </div>
+        <p class="researcher-affiliation">
+          Central University of Punjab, India
+        </p>
 
-      <div class="profile-links">
+        <p class="profile-description">
+          Research interests include abiotic stress,
+          cyanobacterial and microalgal biotechnology,
+          and plant–microbe interaction.
+        </p>
 
-        <a href="mailto:bhardwaj.et.al@gmail.com">
-          <span class="social-icon">✉</span>
-          <span>Email<br>Contact Rupesh</span>
-        </a>
+        <div class="profile-links">
+          <a href="https://scholar.google.com/citations?user=4n5BapoAAAAJ&hl=en"
+             target="_blank" rel="noopener noreferrer">
+            <span class="social-icon">G</span>
+            <span>Google Scholar<br>Publications & Citations</span>
+          </a>
 
-        <a href="https://orcid.org/0009-0009-1212-4610"
-          target="_blank" rel="noopener noreferrer">
-          <span class="social-icon">iD</span>
-          <span>ORCID<br>Research Identity</span>
-        </a>
+          <a href="https://www.linkedin.com/in/prashant-swapnil-a901b526a/"
+             target="_blank" rel="noopener noreferrer">
+            <span class="social-icon">in</span>
+            <span>LinkedIn<br>Professional Profile</span>
+          </a>
+        </div>
+      </article>
 
-        <a href="https://www.linkedin.com/in/rupesh-bhardwaj-442365303/"
-          target="_blank" rel="noopener noreferrer">
-          <span class="social-icon">in</span>
-          <span>LinkedIn<br>Professional Profile</span>
-        </a>
-
-        <a href="https://scholar.google.com/citations?user=pPhs9xgAAAAJ&hl=en"
-          target="_blank" rel="noopener noreferrer">
-          <span class="social-icon">G</span>
-          <span>Google Scholar<br>Publications & Citations</span>
-           <div class="researcher-card">
-
-        <div class="researcher-info">
-            <h3>Dr. Prashant Swapnil</h3>
-
-            <p class="researcher-position">
-                School of Basic Science | Department of Botany
-            </p>
-
-            <p class="researcher-affiliation">
-                Central University of Punjab, India
-            </p>
-
-            <div class="research-interests">
-                <span>Abiotic Stress</span>
-                <span>Cyanobacterial and Microalgal Biotechnology</span>
-                <span>Plant–Microbe Interaction</span>
-            </div>
-
-            <div class="researcher-links">
-                <a href="https://scholar.google.com/citations?user=4n5BapoAAAAJ&hl=en"
-                   target="_blank" rel="noopener noreferrer">
-                    Google Scholar ↗
-                </a>
-
-                <a href="https://www.linkedin.com/in/prashant-swapnil-a901b526a/"
-                   target="_blank" rel="noopener noreferrer">
-                    LinkedIn ↗
-        </a>
-
-      </div>
     </div>
-
   </div>
 </section>
 
