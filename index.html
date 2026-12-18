@@ -53,8 +53,7 @@ a {
 
 img {
   display: block;
-  width: 100%;
-  object-fit: cover;
+  max-width: 100%;
 }
 
 .container {
@@ -131,7 +130,7 @@ img {
 
 .nav-links {
   display: flex;
-  gap: 19px;
+  gap: 17px;
   align-items: center;
 }
 
@@ -224,7 +223,9 @@ img {
 }
 
 .about-image {
+  width: 100%;
   height: 420px;
+  object-fit: cover;
   border-radius: 8px;
 }
 
@@ -240,7 +241,7 @@ img {
   margin-bottom: 6px;
 }
 
-/* RESEARCH */
+/* RESEARCH AREAS */
 
 .research {
   padding: 100px 0;
@@ -253,14 +254,11 @@ img {
 }
 
 .research-card {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
   background: #f6f8f3;
   border: 1px solid var(--border);
   border-radius: 8px;
   overflow: hidden;
-  transition: transform .3s, box-shadow .3s;
+  transition: .3s;
 }
 
 .research-card:hover {
@@ -269,14 +267,13 @@ img {
 }
 
 .research-card img {
+  width: 100%;
   height: 210px;
-  min-height: 210px;
-  max-height: 210px;
+  object-fit: cover;
 }
 
 .research-card-content {
   padding: 25px;
-  flex: 1;
 }
 
 .number {
@@ -391,27 +388,84 @@ img {
   color: var(--muted);
 }
 
-/* GALLERY */
+/* RESEARCH GALLERY */
 
 .gallery {
   padding: 100px 0;
-  background: var(--light);
+  background: #f4f7f1;
 }
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 35px;
 }
 
-.gallery-grid img {
-  height: 240px;
-  border-radius: 6px;
-  transition: transform .3s;
+.gallery-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  overflow: hidden;
+  transition: transform .3s, box-shadow .3s;
 }
 
-.gallery-grid img:hover {
-  transform: scale(1.025);
+.gallery-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(20,65,43,.12);
+}
+
+.gallery-card a {
+  display: block;
+  background: white;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: contain;
+  background: white;
+  padding: 8px;
+  cursor: zoom-in;
+}
+
+.gallery-caption {
+  padding: 20px 22px 24px;
+}
+
+.figure-number {
+  color: #829c70;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.gallery-caption h3 {
+  color: var(--green);
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  margin: 8px 0;
+}
+
+.gallery-caption p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.gallery-attribution {
+  margin-top: 30px;
+  padding: 20px;
+  background: white;
+  border-left: 4px solid var(--lime);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.gallery-attribution a {
+  color: var(--green);
+  font-weight: 700;
 }
 
 /* RESEARCHER PROFILE */
@@ -485,7 +539,7 @@ img {
   flex-shrink: 0;
 }
 
-/* COLLABORATION FORM */
+/* COLLABORATION */
 
 .collaboration {
   padding: 100px 0;
@@ -540,7 +594,7 @@ img {
   margin-bottom: 8px;
 }
 
-.form-card .form-intro {
+.form-intro {
   color: var(--muted);
   font-size: 13px;
   margin-bottom: 25px;
@@ -559,7 +613,6 @@ img {
 }
 
 .form-group input,
-.form-group select,
 .form-group textarea {
   width: 100%;
   padding: 13px 14px;
@@ -570,23 +623,16 @@ img {
   border-radius: 5px;
   background: #fcfdfb;
   outline: none;
-  transition: border .2s;
 }
 
 .form-group input:focus,
-.form-group select:focus,
 .form-group textarea:focus {
   border-color: #77976c;
 }
 
 .form-group textarea {
-  min-height: 110px;
+  min-height: 120px;
   resize: vertical;
-}
-
-.form-group input::placeholder,
-.form-group textarea::placeholder {
-  color: #a0aaa0;
 }
 
 .submit-btn {
@@ -635,7 +681,7 @@ img {
 }
 
 .contact-socials a {
-  border-bottom: 1px solid #b4d49a;
+  border-bottom: 1px solid var(--lime);
   padding-bottom: 3px;
   font-weight: 600;
   font-size: 14px;
@@ -660,7 +706,7 @@ footer a {
   color: var(--lime);
 }
 
-/* RESPONSIVE */
+/* RESPONSIVE DESIGN */
 
 @media(max-width: 1050px) {
   .navbar {
@@ -669,11 +715,11 @@ footer a {
   }
 
   .nav-links {
-    gap: 11px;
+    gap: 10px;
   }
 
   .nav-links a {
-    font-size: 11px;
+    font-size: 10px;
   }
 }
 
@@ -694,6 +740,16 @@ footer a {
 
   .innovation-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width: 700px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-card img {
+    height: 260px;
   }
 }
 
@@ -739,24 +795,18 @@ footer a {
   }
 
   .research-grid,
-  .gallery-grid {
+  .profile-links {
     grid-template-columns: 1fr;
   }
 
   .research-card img {
     height: 220px;
-    min-height: 220px;
-    max-height: 220px;
   }
 
   .profile-card,
   .form-card,
   .team-box {
     padding: 25px;
-  }
-
-  .profile-links {
-    grid-template-columns: 1fr;
   }
 
   .about, .research, .innovation,
@@ -794,17 +844,21 @@ footer a {
     <a href="#research">Research</a>
     <a href="#innovation">Innovation</a>
     <a href="#publications">Publications</a>
+    <a href="#gallery">Gallery</a>
     <a href="#researcher">Rupesh Bhardwaj</a>
     <a href="#collaboration">Collaborate</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
 
-<!-- HERO -->
+<!-- HOME -->
 
 <header class="hero" id="home">
   <div class="hero-content">
-    <div class="kicker">SCIENCE · INNOVATION · SUSTAINABILITY</div>
+
+    <div class="kicker">
+      SCIENCE · INNOVATION · SUSTAINABILITY
+    </div>
 
     <h1>Unlocking the Potential of Microalgae</h1>
 
@@ -821,6 +875,7 @@ footer a {
 
     <a href="#research" class="btn">Explore Our Research →</a>
     <a href="#about" class="btn btn-outline">Discover Our Vision</a>
+
   </div>
 </header>
 
@@ -828,9 +883,11 @@ footer a {
 
 <section class="about" id="about">
   <div class="container">
+
     <div class="about-layout">
 
       <div class="about-text">
+
         <div class="kicker">WHO WE ARE</div>
         <h2 class="section-heading">About the Laboratory</h2>
 
@@ -865,12 +922,14 @@ footer a {
             environmentally responsible solutions.
           </p>
         </div>
+
       </div>
 
       <div>
         <img class="about-image"
           src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=1000"
-          alt="Scientific research and microscopy">
+          alt="Scientific research and microscopy"
+          loading="lazy">
       </div>
 
     </div>
@@ -895,7 +954,7 @@ footer a {
 
       <article class="research-card">
         <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900"
-          alt="Laboratory research">
+          alt="Laboratory research" loading="lazy">
         <div class="research-card-content">
           <div class="number">01 · BIOTECHNOLOGY</div>
           <h3>Microalgal Biotechnology</h3>
@@ -909,7 +968,7 @@ footer a {
 
       <article class="research-card">
         <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=900"
-          alt="Green plants and sustainable agriculture">
+          alt="Green plants and agriculture" loading="lazy">
         <div class="research-card-content">
           <div class="number">02 · AGRICULTURE</div>
           <h3>Biostimulants & Sustainable Agriculture</h3>
@@ -923,7 +982,7 @@ footer a {
 
       <article class="research-card">
         <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=900"
-          alt="Scientific analysis">
+          alt="Scientific analysis" loading="lazy">
         <div class="research-card-content">
           <div class="number">03 · NATURAL PRODUCTS</div>
           <h3>Bioactive Compounds</h3>
@@ -937,7 +996,7 @@ footer a {
 
       <article class="research-card">
         <img src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=900"
-          alt="Water and environmental sustainability">
+          alt="Water and environment" loading="lazy">
         <div class="research-card-content">
           <div class="number">04 · ENVIRONMENT</div>
           <h3>Environmental Biotechnology</h3>
@@ -951,7 +1010,7 @@ footer a {
 
       <article class="research-card">
         <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=900"
-          alt="Microscopy and molecular research">
+          alt="Microscopy and molecular research" loading="lazy">
         <div class="research-card-content">
           <div class="number">05 · OMICS SCIENCES</div>
           <h3>Metabolomics & Proteomics</h3>
@@ -965,7 +1024,7 @@ footer a {
 
       <article class="research-card">
         <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900"
-          alt="Environmental conditions">
+          alt="Environmental conditions" loading="lazy">
         <div class="research-card-content">
           <div class="number">06 · STRESS BIOLOGY</div>
           <h3>Stress Physiology & Adaptation</h3>
@@ -1038,19 +1097,31 @@ footer a {
     </p>
 
     <div class="publication-box">
-      <h3>Scientific Publications</h3>
+
+      <h3>Microalgal-based Sustainable Bio-fungicides</h3>
+
       <p>
-        Research articles, reviews, conference presentations
-        and scientific contributions will be featured here.
+        Bhardwaj R. et al. (2025).
+        Microalgal-based sustainable bio-fungicides:
+        a promising solution to enhance crop yield.
+        Discover Sustainability, 6, 39.
       </p>
+
+      <a class="publication-link"
+        href="https://doi.org/10.1007/s43621-025-00795-9"
+        target="_blank" rel="noopener noreferrer">
+        Read the Research Article →
+      </a>
+
+      <br>
 
       <a class="publication-link"
         href="https://scholar.google.com/citations?user=pPhs9xgAAAAJ&hl=en"
         target="_blank" rel="noopener noreferrer">
-        Explore Publications on Google Scholar →
+        Explore More Publications on Google Scholar →
       </a>
-    </div>
 
+    </div>
   </div>
 </section>
 
@@ -1069,11 +1140,13 @@ footer a {
 
     <div class="team-box">
       <h3>Researchers & Collaborators</h3>
+
       <p>
         We welcome researchers, students, scientists and
         collaborators interested in microalgal science,
         biotechnology and sustainable innovation.
       </p>
+
       <p style="margin-top:15px">
         Researcher profiles, institutional affiliations
         and collaborations will be featured on this platform.
@@ -1083,37 +1156,188 @@ footer a {
   </div>
 </section>
 
-<!-- GALLERY -->
+<!-- SCIENTIFIC RESEARCH GALLERY -->
 
 <section class="gallery" id="gallery">
   <div class="container">
 
-    <div class="kicker">A GLIMPSE INTO OUR SCIENTIFIC WORLD</div>
+    <div class="kicker">OUR SCIENTIFIC CONTRIBUTIONS</div>
     <h2 class="section-heading">Research Gallery</h2>
 
     <p class="section-intro">
-      A visual exploration of scientific research,
-      biological diversity and the world of microalgae.
+      A collection of original research figures, experimental
+      observations, molecular docking visualisations and
+      scientific illustrations highlighting the potential
+      of microalgae in sustainable biotechnology.
     </p>
 
     <div class="gallery-grid">
-      <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=800"
-        alt="Microscopy research">
 
-      <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800"
-        alt="Laboratory research">
+      <!-- GRAPHICAL ABSTRACT -->
 
-      <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800"
-        alt="Scientific analysis">
+      <article class="gallery-card">
+        <a href="gallery/graphical-abstract.webp" target="_blank">
+          <img
+            src="gallery/graphical-abstract.webp"
+            alt="Graphical abstract of microalgal extraction,
+            antifungal activity, GC-MS and SEM analysis"
+            loading="lazy">
+        </a>
 
-      <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=800"
-        alt="Plant biology">
+        <div class="gallery-caption">
+          <span class="figure-number">RESEARCH OVERVIEW</span>
+          <h3>Microalgal Bioactive Discovery</h3>
+          <p>
+            Graphical representation of microalgal cultivation,
+            solvent extraction, antifungal screening, GC-MS
+            characterisation and SEM-based morphological analysis.
+          </p>
+        </div>
+      </article>
 
-      <img src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=800"
-        alt="Environmental research">
+      <!-- ANTIFUNGAL ACTIVITY AND SEM -->
 
-      <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800"
-        alt="Nature and sustainability">
+      <article class="gallery-card">
+        <a href="gallery/antifungal-sem-figure-4.webp" target="_blank">
+          <img
+            src="gallery/antifungal-sem-figure-4.webp"
+            alt="Antifungal activity and SEM observations"
+            loading="lazy">
+        </a>
+
+        <div class="gallery-caption">
+          <span class="figure-number">EXPERIMENTAL FINDINGS</span>
+          <h3>Antifungal Activity & SEM Analysis</h3>
+          <p>
+            Comparative observations of fungal growth and
+            ultrastructural morphological alterations following
+            treatment with microalgal-derived bioactive extracts.
+          </p>
+        </div>
+      </article>
+
+      <!-- DOCKING FIGURE 5 A AND B -->
+
+      <article class="gallery-card">
+        <a href="gallery/molecular-docking-figure-5ab.webp" target="_blank">
+          <img
+            src="gallery/molecular-docking-figure-5ab.webp"
+            alt="Molecular docking interaction diagrams"
+            loading="lazy">
+        </a>
+
+        <div class="gallery-caption">
+          <span class="figure-number">IN SILICO ANALYSIS</span>
+          <h3>Molecular Docking – Interaction Analysis</h3>
+          <p>
+            Two-dimensional ligand interaction mapping and
+            three-dimensional visualisation of molecular
+            interactions within target protein binding pockets.
+          </p>
+        </div>
+      </article>
+
+      <!-- DOCKING FIGURE 5 C AND D -->
+
+      <article class="gallery-card">
+        <a href="gallery/molecular-docking-figure-5cd.webp" target="_blank">
+          <img
+            src="gallery/molecular-docking-figure-5cd.webp"
+            alt="Protein ligand binding visualisation"
+            loading="lazy">
+        </a>
+
+        <div class="gallery-caption">
+          <span class="figure-number">IN SILICO ANALYSIS</span>
+          <h3>Protein–Ligand Binding Visualisation</h3>
+          <p>
+            Molecular interaction maps illustrating ligand
+            positioning and surrounding amino acid residues
+            within the protein binding environment.
+          </p>
+        </div>
+      </article>
+
+      <!-- PDF FIGURE 1 -->
+
+      <article class="gallery-card">
+        <a href="gallery/published-figure-1-fungicide-impacts.png" target="_blank">
+          <img
+            src="gallery/published-figure-1-fungicide-impacts.png"
+            alt="Environmental impacts of synthetic fungicides"
+            loading="lazy">
+        </a>
+
+        <div class="gallery-caption">
+          <span class="figure-number">PUBLISHED RESEARCH · FIGURE 1</span>
+          <h3>Environmental Impacts of Synthetic Fungicides</h3>
+          <p>
+            Scientific illustration highlighting the effects
+            of synthetic fungicide constituents on non-target
+            organisms and environmental systems.
+          </p>
+        </div>
+      </article>
+
+      <!-- PDF FIGURE 2 -->
+
+      <article class="gallery-card">
+        <a href="gallery/published-figure-2-microalgal-antifungal-mechanism.png" target="_blank">
+          <img
+            src="gallery/published-figure-2-microalgal-antifungal-mechanism.png"
+            alt="Antifungal mechanisms of microalgal compounds"
+            loading="lazy">
+        </a>
+
+        <div class="gallery-caption">
+          <span class="figure-number">PUBLISHED RESEARCH · FIGURE 2</span>
+          <h3>Antifungal Mechanisms of Microalgal Compounds</h3>
+          <p>
+            Illustration of bioactive peptides and polysaccharides
+            involved in fungal membrane disruption, cell wall
+            interference and plant immunity enhancement.
+          </p>
+        </div>
+      </article>
+
+      <!-- PDF FIGURE 3 -->
+
+      <article class="gallery-card">
+        <a href="gallery/published-figure-3-microalgal-biostimulant-effects.png" target="_blank">
+          <img
+            src="gallery/published-figure-3-microalgal-biostimulant-effects.png"
+            alt="Microalgal secondary metabolites and plant growth"
+            loading="lazy">
+        </a>
+
+        <div class="gallery-caption">
+          <span class="figure-number">PUBLISHED RESEARCH · FIGURE 3</span>
+          <h3>Microalgal Metabolites as Biostimulants</h3>
+          <p>
+            Overview of secondary metabolites and their
+            potential roles in plant growth, nutrient uptake,
+            root development and seed germination.
+          </p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="gallery-attribution">
+      <strong>Publication acknowledgement:</strong>
+
+      Bhardwaj R. et al. (2025).
+      Microalgal-based sustainable bio-fungicides:
+      a promising solution to enhance crop yield.
+      <em>Discover Sustainability</em>, 6, 39.
+
+      <br><br>
+
+      DOI:
+      <a href="https://doi.org/10.1007/s43621-025-00795-9"
+         target="_blank" rel="noopener noreferrer">
+        10.1007/s43621-025-00795-9
+      </a>
     </div>
 
   </div>
@@ -1135,7 +1359,9 @@ footer a {
     <div class="profile-card">
 
       <div>
-        <div class="profile-label">RESEARCHER & SCIENTIFIC CONTRIBUTOR</div>
+        <div class="profile-label">
+          RESEARCHER & SCIENTIFIC CONTRIBUTOR
+        </div>
 
         <h3>Rupesh Bhardwaj</h3>
 
@@ -1160,26 +1386,25 @@ footer a {
         </a>
 
         <a href="https://orcid.org/0009-0009-1212-4610"
-          target="_blank" rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer">
           <span class="social-icon">iD</span>
           <span>ORCID<br>Research Identity</span>
         </a>
 
         <a href="https://www.linkedin.com/in/rupesh-bhardwaj-442365303/"
-          target="_blank" rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer">
           <span class="social-icon">in</span>
           <span>LinkedIn<br>Professional Profile</span>
         </a>
 
         <a href="https://scholar.google.com/citations?user=pPhs9xgAAAAJ&hl=en"
-          target="_blank" rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer">
           <span class="social-icon">G</span>
           <span>Google Scholar<br>Publications & Citations</span>
         </a>
 
       </div>
     </div>
-
   </div>
 </section>
 
@@ -1189,7 +1414,6 @@ footer a {
   <div class="container">
 
     <div class="kicker">CONNECT · COLLABORATE · INNOVATE</div>
-
     <h2 class="section-heading">Collaborate With Us</h2>
 
     <p class="section-intro">
@@ -1234,8 +1458,6 @@ footer a {
 
       </div>
 
-      <!-- FORM SUBMISSION THROUGH FORMSUBMIT -->
-
       <div class="form-card">
 
         <h3>Research Collaboration Application</h3>
@@ -1258,14 +1480,12 @@ footer a {
           <input type="hidden" name="_captcha"
             value="true">
 
-          <!-- Honeypot spam protection -->
           <input type="text" name="_honey"
-            style="display:none">
+            style="display:none" tabindex="-1" autocomplete="off">
 
           <div class="form-group">
             <label for="applicant-name">Full Name *</label>
-            <input
-              type="text"
+            <input type="text"
               id="applicant-name"
               name="Full Name"
               placeholder="Enter your full name"
@@ -1275,8 +1495,7 @@ footer a {
 
           <div class="form-group">
             <label for="specialization">Area of Specialization *</label>
-            <input
-              type="text"
+            <input type="text"
               id="specialization"
               name="Area of Specialization"
               placeholder="e.g. Microbiology, Biotechnology, Botany"
@@ -1285,8 +1504,7 @@ footer a {
 
           <div class="form-group">
             <label for="university">University / Institution *</label>
-            <input
-              type="text"
+            <input type="text"
               id="university"
               name="University or Institution"
               placeholder="Enter your institution"
@@ -1296,8 +1514,7 @@ footer a {
 
           <div class="form-group">
             <label for="applicant-email">Contact Email *</label>
-            <input
-              type="email"
+            <input type="email"
               id="applicant-email"
               name="Email Address"
               placeholder="yourname@example.com"
@@ -1319,22 +1536,19 @@ footer a {
           </button>
 
           <p class="form-note">
-            By submitting this form, you agree to share these
-            details with Microalgal Potential Laboratory for
-            the purpose of responding to your collaboration enquiry.
-            Your details will be processed by the external
-            form service used to deliver your application.
+            Your details will be processed for the purpose of
+            responding to your collaboration enquiry. The form
+            is delivered through an external form service.
           </p>
 
         </form>
-
       </div>
 
     </div>
   </div>
 </section>
 
-<!-- CONTACT RUPESH BHARDWAJ -->
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
   <div class="container">
@@ -1353,12 +1567,11 @@ footer a {
 
     <div class="contact-details">
 
-      <p>
-        <strong>Researcher:</strong> Rupesh Bhardwaj
-      </p>
+      <p><strong>Researcher:</strong> Rupesh Bhardwaj</p>
 
       <p>
-        <strong>Laboratory:</strong> Microalgal Potential Laboratory
+        <strong>Laboratory:</strong>
+        Microalgal Potential Laboratory
       </p>
 
       <p>
@@ -1371,7 +1584,7 @@ footer a {
       <p>
         <strong>ORCID:</strong>
         <a href="https://orcid.org/0009-0009-1212-4610"
-          target="_blank" rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer">
           0009-0009-1212-4610
         </a>
       </p>
@@ -1379,24 +1592,26 @@ footer a {
     </div>
 
     <div class="contact-socials">
+
       <a href="https://www.linkedin.com/in/rupesh-bhardwaj-442365303/"
-        target="_blank" rel="noopener noreferrer">
+         target="_blank" rel="noopener noreferrer">
         LinkedIn ↗
       </a>
 
       <a href="https://scholar.google.com/citations?user=pPhs9xgAAAAJ&hl=en"
-        target="_blank" rel="noopener noreferrer">
+         target="_blank" rel="noopener noreferrer">
         Google Scholar ↗
       </a>
 
       <a href="https://orcid.org/0009-0009-1212-4610"
-        target="_blank" rel="noopener noreferrer">
+         target="_blank" rel="noopener noreferrer">
         ORCID ↗
       </a>
 
       <a href="mailto:bhardwaj.et.al@gmail.com">
         Email ↗
       </a>
+
     </div>
 
   </div>
