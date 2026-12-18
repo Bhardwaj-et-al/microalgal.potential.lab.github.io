@@ -7,14 +7,29 @@
 <meta name="description" content="Microalgal Potential Laboratory explores microalgae and cyanobacteria for sustainable biotechnology, agriculture and environmental innovation.">
 <title>Microalgal Potential Laboratory</title>
 
-/* RESEARCH AREA CARDS */
+
+/* RESEARCH AREAS DESIGN */
+
+.research-intro {
+  max-width: 780px;
+  color: #657168;
+  margin-bottom: 38px;
+}
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+  margin-top: 35px;
+}
+
 .research-card {
   padding: 0;
   overflow: hidden;
   background: #f6f8f2;
   border: 1px solid #e5ebdf;
-  border-radius: 9px;
-  transition: transform .3s, box-shadow .3s;
+  border-radius: 8px;
+  transition: transform .3s ease, box-shadow .3s ease;
 }
 
 .research-card:hover {
@@ -24,38 +39,52 @@
 
 .research-card img {
   width: 100%;
-  height: 190px;
+  height: 215px;
   object-fit: cover;
   display: block;
 }
 
 .research-card-content {
-  padding: 23px;
+  padding: 25px;
+}
+
+.research-card-content span {
+  color: #78966e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
 }
 
 .research-card h3 {
   color: #174b37;
-  margin: 8px 0;
-  font-size: 19px;
+  font-size: 20px;
+  line-height: 1.4;
+  margin: 12px 0;
 }
 
 .research-card p {
   font-size: 14px;
+  line-height: 1.8;
   color: #59685e;
+  margin-bottom: 5px;
 }
 
-.research-label {
-  color: #79976d;
-  font-size: 11px;
-  font-weight: bold;
-  letter-spacing: 1.5px;
+@media (max-width: 900px) {
+  .research-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
-.research-intro {
-  max-width: 750px;
-  color: #657168;
-}
+@media (max-width: 600px) {
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
 
+  .research-card img {
+    height: 220px;
+  }
+}
+  
 <style>
 :root {
   --green: #174b37;
@@ -257,94 +286,115 @@ footer a { color: var(--lime); }
   </div>
 </section>
 
+
 <section id="research">
+
   <div class="kicker">EXPLORING NEW FRONTIERS</div>
+
   <h2 class="section-title">Our Research Areas</h2>
 
   <p class="research-intro">
-    Our research explores the diverse potential of microalgae
-    and cyanobacteria across biotechnology, agriculture,
-    environmental sciences and sustainable innovation.
-    We integrate fundamental biological research with
-    emerging technologies to discover new possibilities.
+    We explore the diverse biological and biotechnological
+    potential of microalgae and cyanobacteria, translating
+    scientific discoveries into innovative solutions for
+    agriculture, biotechnology and environmental sustainability.
   </p>
 
-  <div class="grid">
+  <div class="research-grid">
 
+    <!-- 01 -->
     <div class="research-card">
-      <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800"
+      <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900"
       alt="Scientific laboratory research">
       <div class="research-card-content">
-        <div class="research-label">01 · BIOTECHNOLOGY</div>
+        <span>01 · BIOTECHNOLOGY</span>
         <h3>Microalgal Biotechnology</h3>
-        <p>Exploring microalgal diversity, cultivation,
-        physiology and innovative biotechnological
-        applications.</p>
+        <p>
+          Exploring microalgal diversity, cultivation,
+          physiology, cellular processes and innovative
+          biotechnological applications.
+        </p>
       </div>
     </div>
 
+    <!-- 02 -->
     <div class="research-card">
-      <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=800"
+      <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=900"
       alt="Green plants and sustainable agriculture">
       <div class="research-card-content">
-        <div class="research-label">02 · AGRICULTURE</div>
+        <span>02 · AGRICULTURE</span>
         <h3>Biostimulants & Sustainable Agriculture</h3>
-        <p>Developing microalgae-based biostimulants,
-        biofertilizers and sustainable approaches
-        to plant growth and crop productivity.</p>
+        <p>
+          Developing microalgae-based biostimulants,
+          biofertilizers and biological solutions
+          for sustainable crop production and plant health.
+        </p>
       </div>
     </div>
 
+    <!-- 03 -->
     <div class="research-card">
-      <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800"
-      alt="Scientific analytical laboratory">
+      <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=900"
+      alt="Scientific analytical research">
       <div class="research-card-content">
-        <div class="research-label">03 · NATURAL PRODUCTS</div>
+        <span>03 · NATURAL PRODUCTS</span>
         <h3>Bioactive Compounds</h3>
-        <p>Discovering valuable microalgal metabolites
-        and investigating their biological,
-        biochemical and functional potential.</p>
+        <p>
+          Discovering valuable microalgal metabolites
+          and investigating their biological,
+          biochemical and functional properties.
+        </p>
       </div>
     </div>
 
+    <!-- 04 -->
     <div class="research-card">
-      <img src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=800"
+      <img src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=900"
       alt="Water and environmental sustainability">
       <div class="research-card-content">
-        <div class="research-label">04 · ENVIRONMENT</div>
+        <span>04 · ENVIRONMENT</span>
         <h3>Environmental Biotechnology</h3>
-        <p>Exploring wastewater valorisation,
-        resource recovery, bioremediation
-        and environmental applications.</p>
+        <p>
+          Exploring wastewater valorisation,
+          bioremediation, resource recovery
+          and environmentally sustainable technologies.
+        </p>
       </div>
     </div>
 
+    <!-- 05 -->
     <div class="research-card">
-      <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=800"
-      alt="Microscopy and scientific research">
+      <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=900"
+      alt="Microscopy and laboratory research">
       <div class="research-card-content">
-        <div class="research-label">05 · OMICS SCIENCES</div>
+        <span>05 · OMICS SCIENCES</span>
         <h3>Metabolomics & Proteomics</h3>
-        <p>Integrating analytical chemistry,
-        molecular approaches, proteomics,
-        metabolomics and bioinformatics.</p>
+        <p>
+          Integrating analytical chemistry,
+          metabolomics, proteomics and bioinformatics
+          to understand complex biological processes.
+        </p>
       </div>
     </div>
 
+    <!-- 06 -->
     <div class="research-card">
-      <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800"
+      <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900"
       alt="Environmental conditions and nature">
       <div class="research-card-content">
-        <div class="research-label">06 · STRESS BIOLOGY</div>
+        <span>06 · STRESS BIOLOGY</span>
         <h3>Stress Physiology & Adaptation</h3>
-        <p>Understanding microalgal responses,
-        physiological adaptations and metabolic
-        changes under environmental stress.</p>
+        <p>
+          Investigating microalgal responses,
+          physiological adaptations and metabolic
+          changes under environmental stress conditions.
+        </p>
       </div>
     </div>
 
   </div>
 </section>
+
 
 <section id="research">
   <div class="kicker">OUR SCIENTIFIC INTERESTS</div>
